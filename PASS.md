@@ -1,0 +1,41 @@
+# Parallel Activity Specification Schema (PASS)
+
+The Parallel Activity Specification Schema (PASS) is a modeling language and framework designed to represent and analyze complex business processes. PASS provides a subject-oriented approach to process modeling, focusing on the interactions and collaborations between different subjects or actors involved in a process.
+
+## Introduction
+
+In the field of business process management, PASS offers a powerful tool for modeling, analyzing, and orchestrating business processes. It allows for the representation of complex process behaviors, including parallel activities, decision points, synchronization, and resource allocation.
+
+## Subject-Oriented Modeling
+
+PASS employs a subject-oriented modeling paradigm, where subjects represent the actors or participants involved in a process. By modeling processes from a subject-oriented perspective, PASS enables a more intuitive and natural representation of complex processes. This approach facilitates a better understanding of the interactions and dependencies between subjects.
+
+## Two Levels of Modeling
+
+PASS utilizes two levels of modeling to capture the intricacies of business processes:
+
+### Subject Interaction Diagram (SID)
+
+The Subject Interaction Diagram (SID) provides an overview of the collaboration and interactions between subjects in a process. It visualizes the flow of messages and the exchange of information between subjects, highlighting the coordination and dependencies between actors. The SID offers a high-level perspective of the process, capturing the relationships and communication patterns between subjects.
+
+### Subject Behavior Diagram (SBD)
+
+The Subject Behavior Diagram (SBD) focuses on the behavior and activities of individual subjects. It provides a detailed view of each subject's activities, decisions, and interactions within the process. The SBD captures the sequential, parallel, and conditional behavior of subjects, allowing for a granular representation of their activities and responsibilities.
+
+By combining the SID and SBD, PASS enables a comprehensive representation of complex business processes, considering both the collaboration between subjects and the behavior of individual actors.
+
+## Core Concepts
+
+In PASS, the core concepts are:
+
+- **Subjects**: Represent actors or participants involved in a process. Each subject has its own activities, resources, and data.
+- **Activities**: Represent the tasks or actions performed by subjects in a process. Activities can be sequential, parallel, or conditional.
+- **Messages**: Enable communication and exchange of information between subjects.
+- **Resources**: Represent the resources required or consumed by activities.
+- **Conditions**: Define the criteria or conditions that determine the execution or flow of activities.
+- **Data**: Capture the data or information associated with activities and subjects.
+
+By utilizing these core concepts and the two levels of modeling, PASS provides a comprehensive framework for modeling and orchestrating complex business processes.
+
+For more detailed information, examples, and advanced topics related to PASS, please refer to the additional resources and references provided in the sidebar.
+
