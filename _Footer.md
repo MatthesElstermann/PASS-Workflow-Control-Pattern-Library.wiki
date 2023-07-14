@@ -9,7 +9,7 @@ Licensed under the [MIT License](https://opensource.org/licenses/MIT).
 
 **Resources:**
 - [GitHub Repository](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library)
-- [Documentation Homepage](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library)
+- [Documentation Homepage](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki)
 
 For any inquiries, please contact the author.
 
