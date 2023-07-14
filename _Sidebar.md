@@ -10,7 +10,7 @@
      - [Petri Nets](Petri-Nets)
        - [Introduction](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/Petri-Nets#introduction)
        - [Components](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/Petri-Nets#components)
-       - [Modeling Techniques](Petri-Nets/Modeling-Techniques)
+       - [Modeling Techniques](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/Petri-Nets#modeling-techniques)
 
   </details>
 
