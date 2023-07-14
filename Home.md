@@ -1,5 +1,5 @@
-# Welcome to the PASS Documentation
-The PASS Documentation is a comprehensive guide that aims to bridge the gap between Petri Nets and the Parallel Activity Specification Schema (PASS). In this documentation, we provide a detailed translation of Petri Nets into PASS, showcasing the capabilities of both modeling languages. Our goal is to help readers navigate the world of PASS modeling language more easily
+# Welcome to the PASS Workflow Control Pattern Library
+The PASS Workflow Control Pattern Library is a comprehensive guide that aims to bridge the gap between Petri Nets and the Parallel Activity Specification Schema (PASS). In this documentation, we provide a detailed translation of Petri Nets into PASS, showcasing the capabilities of both modeling languages. Our goal is to help readers navigate the world of PASS modeling language more easily.
 
 ## What are Workflow Control Patterns (WCPs)?
 Workflow Control Patterns (WCPs) are a set of common control-flow structures that are widely used in process modeling. These patterns represent typical behaviors and structures found in various business processes. Understanding and implementing these patterns is crucial for designing effective and reliable process models
