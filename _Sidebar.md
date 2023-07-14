@@ -134,7 +134,7 @@
 
 **Resources**
 
-- [GitHub Repository](https://github.com/sanjasm/PetriNetConvertingToPASS)
-- [Documentation Homepage](https://github.com/sanjasm/PetriNetConvertingToPASS/wiki)
-- [Issue Tracker](https://github.com/sanjasm/PetriNetConvertingToPASS/issues)
+- [GitHub Repository](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library)
+- [Documentation Homepage](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki)
+- [Issue Tracker](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/issues)
 
