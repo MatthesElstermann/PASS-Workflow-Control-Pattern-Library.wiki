@@ -29,9 +29,8 @@ By combining the SID and SBD, PASS enables a comprehensive representation of com
 In PASS, the core concepts are:
 
 - **Subjects**: Represent actors or participants involved in a process. Each subject has its own activities, resources, and data.
-- **Activities**: Represent the tasks or actions performed by subjects in a process. Activities can be sequential, parallel, or conditional.
 - **Messages**: Enable communication and exchange of information between subjects.
-- **Resources**: Represent the resources required or consumed by activities.
+- **States**: Represent the tasks or actions performed by subjects in a process. States can be a Send STate, Receive State or Do State.
 - **Conditions**: Define the criteria or conditions that determine the execution or flow of activities.
 - **Data**: Capture the data or information associated with activities and subjects.
 
