@@ -10,4 +10,4 @@ A fully-fledged process modeling language should be capable of expressing all 43
 ## Explore PASS and WCPs
 In this documentation, we delve into the intricacies of the PASS modeling language and showcase how it enables the representation of all 43 Workflow Control Patterns. Whether you're new to PASS or seeking a comprehensive reference, this documentation will serve as your guide to mastering PASS modeling.
 
-Feel free to navigate through the various sections and examples provided to gain a deeper understanding of how Petri Nets can be effectively translated into the PASS modeling language
+Feel free to navigate through the various sections and examples provided to gain a deeper understanding of how Petri Nets can be effectively translated into the PASS modeling language. Additionally, you can visit the [Workflow Patterns website](http://www.workflowpatterns.com/) for further exploration of the original Workflow Control Patterns proposed by van der Aalst
