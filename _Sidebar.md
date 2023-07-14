@@ -31,7 +31,7 @@
    <summary>Basic Control Flow Patterns</summary>
 
   - [Basic Control Flow Patterns](Converting-Petri-Nets-to-PASS/Basic-Control-Flow-Patterns)
-    - [WCP-1: Sequence Pattern](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%901:-Sequence-Pattern#description)
+    - [WCP-1: Sequence Pattern](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%901:-Sequence-Pattern)
     - [WCP-2: Parallel Split](Converting-Petri-Nets-to-PASS/WCP-2-Parallel-Split)
     - [WCP-3: Synchronization](Converting-Petri-Nets-to-PASS/WCP-3-Synchronization)
     - [WCP-4: Exclusive Choice](Converting-Petri-Nets-to-PASS/WCP-4-Exclusive-Choice)
