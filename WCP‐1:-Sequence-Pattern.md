@@ -21,23 +21,7 @@ When translating the Sequence Pattern into the Parallel Activity Specification S
 ![WCP-1_Variation1_Overview](https://github.com/sanjasm/PetriNetConvertingToPASS/assets/120507810/ae2eab9b-4b98-485d-9da5-52ae28b78d02)
 
 
-### Advantages and Use Cases
-
-
-
-
-The Sequence Pattern offers several advantages in process modeling:
-
-1. Order Enforcement: By using the Sequence Pattern, you can ensure that activities are executed in a specific order, maintaining the desired sequence of operations.
-
-2. Dependency Management: This pattern allows you to express dependencies between activities, ensuring that an activity can only start once its predecessor has been completed.
-
-The Sequence Pattern is commonly used in various use cases, such as:
-
-* Software development processes with a linear flow of tasks.
-* Manufacturing processes with a predefined sequence of operations.
-* Service-oriented workflows with a specific order of service execution.
-### Conclusion
+### Discussion
 The WCP-1 Sequence Pattern provides a simple yet powerful way to model sequential activities within a process. By using this pattern, you can effectively represent and manage the order of execution, enabling precise control over the flow of activities.
 
 Remember to add the appropriate images for the Petri-Net and PASS representations of the Sequence Pattern. You can customize and expand upon this draft as needed to fit your project's requirements.
