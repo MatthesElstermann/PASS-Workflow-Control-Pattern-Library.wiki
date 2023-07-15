@@ -36,6 +36,12 @@ This pattern demonstrates a straightforward sequential execution of activities w
 <img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/bb672068-f193-4cab-a49f-2f12b2e273e2" alt= "WCP-1_Variation2_Overview" width="700">
 
 
+This variation consists of two subjects connected by a sequential flow. The sequence starts in Subject 1 and continues to Subject 2 through a Send and a Receive State.
+
+The Subject Behavior Diagrams (SBD's) illustrates the sequential execution of activities in both subjects.
+This variation demonstrates a simple sequential flow of activities between two subjects. It showcases how messages are exchanged between subjects to control the process flow and ensure activities are performed in the correct order
+
+
 
 ## Discussion
 The WCP-1 Sequence Pattern provides a simple yet powerful way to model sequential activities within a process. By using this pattern, you can effectively represent and manage the order of execution, enabling precise control over the flow of activities.
