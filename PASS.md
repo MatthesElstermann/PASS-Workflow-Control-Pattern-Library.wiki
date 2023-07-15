@@ -33,6 +33,7 @@ The image showcases different types of subjects in the PASS modeling language: S
 
    <img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/7827d06f-378b-4658-901a-d09f5d106478" alt="PASS_Components_Subjects" width="700">
 
+
 * **Subject**: Represents an individual actor or participant in the process. Each subject has its own set of activities, resources, and data.
 * **Multi-Subject**: Represents multiple instances of a subject with the same role or type. It allows for the modeling of parallel activities involving multiple participants. Multi-Subject refers to multiple instances of the same subject type.
 * **Interface Subject**: Represents an abstract or interface role that can be implemented by multiple subjects. It defines a common set of activities and behaviors that subjects implementing the interface should adhere to. Interface Subjects do not have a Subject Behavior Diagram (SBD) as it may not be necessary or has already been described elsewhere, or due to its complexity.
