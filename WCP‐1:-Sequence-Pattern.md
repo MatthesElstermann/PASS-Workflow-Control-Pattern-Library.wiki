@@ -20,7 +20,9 @@ When translating the Sequence Pattern into the Parallel Activity Specification S
 
 ### PASS Variation 1: Simple Sequence with one Subject
 
-![WCP-1_Variation1_Overview](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/fa9796cd-814f-4111-8a73-fdf7042effb3)
+
+<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/fa9796cd-814f-4111-8a73-fdf7042effb3" alt="WCP-1_Variation1_Overview" width="800">
+
 
 
 ## Discussion
