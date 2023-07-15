@@ -7,7 +7,7 @@ The Basic Control Flow Patterns comprises: WCP-1 to WCP-5. Each pattern represen
 
 * [WCP-2 Parallel Split](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%902:-Parallel-Split): This pattern enables parallel execution of activities. It represents a split in the process flow where multiple activities can be executed simultaneously, independent of each other. Once all parallel activities are completed, the process flow is consolidated again.
 
-* WCP-3 Synchronization: This pattern is used to synchronize parallel branches in the process flow. It represents a join point where multiple parallel flows converge, ensuring that all parallel activities have completed before proceeding further.
+* [WCP-3 Synchronization](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%903:-Synchronization): This pattern is used to synchronize parallel branches in the process flow. It represents a join point where multiple parallel flows converge, ensuring that all parallel activities have completed before proceeding further.
 
 * WCP-4 Exclusive Choice: In this pattern, a decision is made based on a condition, leading to different possible paths in the process flow. It represents a branching structure where only one of the available paths is selected based on the evaluation of conditions.
 
