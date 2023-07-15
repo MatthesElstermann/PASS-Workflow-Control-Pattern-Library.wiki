@@ -16,7 +16,7 @@ In a Petri-Net representation, the Sequence Pattern is depicted using a series o
 (Source: http://www.workflowpatterns.com/patterns/control/basic/wcp1.php)
 
 ## PASS Representation
-When translating the Sequence Pattern into the Parallel Activity Specification Schema (PASS), the pattern is represented using PASS constructs. In PASS, each activity within the sequence is represented as a State (Do State, Send State, Receive State), and the order of execution is defined using Transitions. In PASS there are two simple ways to represent the Sequence Pattern: [Simple Sequence with one Subject](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%901:-Sequence-Pattern#pass-variation-1-simple-sequence-with-one-subject) and Sequence Across Two Subjects with Message Exchange.
+When translating the Sequence Pattern into the Parallel Activity Specification Schema (PASS), the pattern is represented using PASS constructs. In PASS, each activity within the sequence is represented as a State (Do State, Send State, Receive State), and the order of execution is defined using Transitions. In PASS there are two simple ways to represent the Sequence Pattern: [Simple Sequence with one Subject](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%901:-Sequence-Pattern#pass-variation-1-simple-sequence-with-one-subject) and [Sequence Across Two Subjects with Message Exchange](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%901:-Sequence-Pattern#pass-variation-2-sequence-across-two-subjects-with-message-exchange).
 
 ### PASS Variation 1: Simple Sequence with one Subject
 
