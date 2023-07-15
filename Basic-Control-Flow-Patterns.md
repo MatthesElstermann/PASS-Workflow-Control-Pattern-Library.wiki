@@ -3,7 +3,7 @@ The Basic Control Flow Patterns, introduced by van der Aalst, are a set of funda
 
 The Basic Control Flow Patterns comprises: WCP-1 to WCP-5. Each pattern represents a specific control flow structure and can be used to model different types of process behaviors. Let's briefly explore each category:
 
-* WCP-1 Sequence: In this pattern, activities are executed sequentially, one after another, following a defined order. It represents a linear flow of activities where each activity depends on the successful completion of the previous one.
+* [WCP-1 Sequence](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%901:-Sequence-Pattern): In this pattern, activities are executed sequentially, one after another, following a defined order. It represents a linear flow of activities where each activity depends on the successful completion of the previous one.
 
 * WCP-2 Parallel Split: This pattern enables parallel execution of activities. It represents a split in the process flow where multiple activities can be executed simultaneously, independent of each other. Once all parallel activities are completed, the process flow is consolidated again.
 
