@@ -24,8 +24,6 @@ When translating the Sequence Pattern into the Parallel Activity Specification S
 ### Discussion
 The WCP-1 Sequence Pattern provides a simple yet powerful way to model sequential activities within a process. By using this pattern, you can effectively represent and manage the order of execution, enabling precise control over the flow of activities.
 
-Remember to add the appropriate images for the Petri-Net and PASS representations of the Sequence Pattern. You can customize and expand upon this draft as needed to fit your project's requirements.
-
 
 
 
