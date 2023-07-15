@@ -33,6 +33,9 @@ This pattern demonstrates a straightforward sequential execution of activities w
 
 
 
+<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/bb672068-f193-4cab-a49f-2f12b2e273e2" alt= "WCP-1_Variation2_Overview" width="700">
+
+
 
 ## Discussion
 The WCP-1 Sequence Pattern provides a simple yet powerful way to model sequential activities within a process. By using this pattern, you can effectively represent and manage the order of execution, enabling precise control over the flow of activities.
