@@ -52,6 +52,8 @@ In the provided example image of the SID, we can see Subject A and Subject B, re
 ### States & Transitions
 
 In the context of the Subject Behavior Diagrams (SBDs), states and transitions play a crucial role in modeling the behavior and activities of individual subjects. Unlike the Subject Interaction Diagram (SID), which focuses on the interaction between subjects, the SBDs provide a detailed view of how each subject behaves within the process.
+
+
 <img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/ace38f3d-64c3-428a-845c-e074ae08a58e" alt="PASS_Components_States_Transitions" width="800">
 
 **States**
