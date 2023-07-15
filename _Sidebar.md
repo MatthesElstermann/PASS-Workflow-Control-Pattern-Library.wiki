@@ -20,7 +20,7 @@
     - [PASS](PASS)
       - [Introduction](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/PASS#introduction)
       - [Components](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/PASS#components)
-        - [Subjects](PASS/Modeling-Guidelines)
+        - [Subjects](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/PASS#subjects)
         - [Messages](..)
         - [States&Transitions](..)
 
