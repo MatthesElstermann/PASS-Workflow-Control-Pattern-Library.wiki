@@ -42,7 +42,7 @@ The image showcases different types of subjects in the PASS modeling language: S
 The use of different subject types in the PASS modeling language provides flexibility and enables the representation of complex process scenarios involving various actors and their interactions
 
 
-### - **Messages**:
+### Messages
 Enable communication and exchange of information between subjects.
 
 - **States**: Represent the internal tasks or actions performed by subjects in a process. The states include the Do State, Receive State, and Send State.
