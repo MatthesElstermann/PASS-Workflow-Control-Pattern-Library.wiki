@@ -18,7 +18,7 @@
   <summary>PASS</summary>
 
     - [PASS](PASS)
-      - [Introduction](PASS/Introduction)
+      - [Introduction](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/PASS#introduction)
       - [Components](PASS/Components)
       - [Modeling Guidelines](PASS/Modeling-Guidelines)
 
