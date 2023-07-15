@@ -1,7 +1,7 @@
 # WCP-1: Sequence Pattern
 WCP-1, also known as the Sequence Pattern, is one of the fundamental Workflow Control Patterns (WCPs) used in process modeling. This pattern represents a sequential execution of activities, where each activity is performed one after the other in a defined order.
 
-### Description
+## ### Description
 The Sequence Pattern consists of a series of activities connected in a linear sequence. The output of one activity serves as the input for the subsequent activity, ensuring a sequential flow of execution. This pattern is often used to model processes where activities must be performed in a specific order or when there are dependencies between activities.
 
 ### Petri-Net Representation
