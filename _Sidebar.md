@@ -21,7 +21,7 @@
       - [Introduction](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/PASS#introduction)
       - [Components](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/PASS#components)
         - [Subjects](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/PASS#subjects)
-        - [Messages](..)
+        - [Messages](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/PASS#messages)
         - [States&Transitions](..)
 
   </details>
