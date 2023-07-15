@@ -24,6 +24,16 @@ When translating the Sequence Pattern into the Parallel Activity Specification S
 <img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/fa9796cd-814f-4111-8a73-fdf7042effb3" alt="WCP-1_Variation1_Overview" width="800">
 
 
+## PASS Variation 1: Simple Sequence with one Subject
+
+This image represents a basic workflow control pattern in PASS, showcasing a simple sequence with one subject. The Subject Interaction Diagram (SID) consists of a single subject, representing an actor or participant involved in the process.
+
+In the Subject Behavior Diagram (SBD), there is a sequential flow of activities represented by three consecutive Do States. The naming convention used in the Petri net model has been incorporated into the model.
+
+This pattern demonstrates a straightforward sequential execution of activities within a single subject, providing a clear representation of the process flow.
+
+
+
 
 ## Discussion
 The WCP-1 Sequence Pattern provides a simple yet powerful way to model sequential activities within a process. By using this pattern, you can effectively represent and manage the order of execution, enabling precise control over the flow of activities.
