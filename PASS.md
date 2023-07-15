@@ -45,6 +45,8 @@ The use of different subject types in the PASS modeling language provides flexib
 ### Messages
 Enable communication and exchange of information between subjects.
 
+![PASS_Components_Messages](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/15a8259d-37be-4fee-a8a2-d1dec745b53d)
+
 - **States**: Represent the internal tasks or actions performed by subjects in a process. The states include the Do State, Receive State, and Send State.
 - **Transitions**: Connect the different states within a subject, representing the flow of execution.
 - **Conditions**: Define the criteria or conditions that determine the execution or flow of activities.
