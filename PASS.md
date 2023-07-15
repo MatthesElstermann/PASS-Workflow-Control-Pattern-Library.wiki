@@ -28,7 +28,10 @@ By combining the SID and SBD, PASS enables a comprehensive representation of com
 
 PASS comprises several core components that define the structure and behavior of a process. These components include:
 
-- **Subjects**: Represent actors or participants involved in a process. Each subject has its own activities, resources, and data.
+### Subjects 
+Represent actors or participants involved in a process. Each subject has its own activities, resources, and data.
+
+
 ![PASS_Components_Subjects](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/7827d06f-378b-4658-901a-d09f5d106478)
 
 - **Messages**: Enable communication and exchange of information between subjects.
