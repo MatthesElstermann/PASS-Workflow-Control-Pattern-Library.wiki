@@ -24,17 +24,16 @@ The Subject Behavior Diagram (SBD) focuses on the behavior and activities of ind
 
 By combining the SID and SBD, PASS enables a comprehensive representation of complex business processes, considering both the collaboration between subjects and the behavior of individual actors.
 
-## Core Concepts
+## Components
 
-In PASS, the core concepts are:
+PASS comprises several core components that define the structure and behavior of a process. These components include:
 
 - **Subjects**: Represent actors or participants involved in a process. Each subject has its own activities, resources, and data.
 - **Messages**: Enable communication and exchange of information between subjects.
-- **States**: Represent the tasks or actions performed by subjects in a process. States can be a Send STate, Receive State or Do State.
+- **States**: Represent the internal tasks or actions performed by subjects in a process. The states include the Do State, Receive State, and Send State.
+- **Transitions**: Connect the different states within a subject, representing the flow of execution.
 - **Conditions**: Define the criteria or conditions that determine the execution or flow of activities.
 - **Data**: Capture the data or information associated with activities and subjects.
-
-By utilizing these core concepts and the two levels of modeling, PASS provides a comprehensive framework for modeling and orchestrating complex business processes.
 
 For more detailed information, examples, and advanced topics related to PASS, please refer to the additional resources and references provided in the sidebar.
 
