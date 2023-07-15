@@ -31,7 +31,7 @@ PASS comprises several core components that define the structure and behavior of
 ### Subjects 
 Represent actors or participants involved in a process. Each subject has its own activities, resources, and data.
 
-<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/7827d06f-378b-4658-901a-d09f5d106478" alt="PASS_Components_Subjects" width="500">
+<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/7827d06f-378b-4658-901a-d09f5d106478" alt="PASS_Components_Subjects" width="700">
 
 
 
