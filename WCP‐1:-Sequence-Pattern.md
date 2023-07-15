@@ -29,6 +29,8 @@ In the Subject Behavior Diagram (SBD), there is a sequential flow of activities 
 
 This pattern demonstrates a straightforward sequential execution of activities within a single subject, providing a clear representation of the process flow.
 
+### PASS Variation 2: Sequence Across Two Subjects with Message Exchange
+
 
 
 
