@@ -56,10 +56,10 @@ In the context of the Subject Behavior Diagrams (SBDs), states and transitions p
 
 <img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/ace38f3d-64c3-428a-845c-e074ae08a58e" alt="PASS_Components_States_Transitions" width="800">
 
-**States**
+### States
 There are three types of states that can be observed in the SBDs: Do States, Send States, and Receive States. The Do States are represented by yellow states and indicate the activities or tasks that a subject performs internally. These states capture the specific actions or operations carried out by the subject within the process. Send States, depicted in green, represent the points where a subject initiates the sending of a message to another subject. Receive States, shown in red, represent the points where a subject expects to receive a message from another subject.
 
-**Transitions**
+### Transitions
 Transitions in the SBDs connect different states and represent the flow of the process. They define the conditions or criteria that must be satisfied for a subject to transition from one state to another. Transitions can be categorized into three types: DO Transitions, Send Transitions, and Receive Transitions.
 
 * DO Transitions: These transitions connect a Do State to an other State and define the conditions that need to be met for a subject to move from one activity to another within its internal behavior.
