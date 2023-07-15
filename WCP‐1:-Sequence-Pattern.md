@@ -5,7 +5,7 @@ WCP-1, also known as the Sequence Pattern, is one of the fundamental Workflow Co
 The Sequence Pattern consists of a series of activities connected in a linear sequence. The output of one activity serves as the input for the subsequent activity, ensuring a sequential flow of execution. This pattern is often used to model processes where activities must be performed in a specific order or when there are dependencies between activities.
 
 ### Petri-Net Representation
-In a Petri-Net representation, the Sequence Pattern is depicted using a series of interconnected places and transitions. Each place represents the completion of an activity, [and](https://github.com/sanjasm/PetriNetConvertingToPASS/wiki/WCP%E2%80%901:-Sequence-Pattern#pass-representation)the transitions represent the triggers for moving to the next activity. Tokens flow through the places, indicating the progress of the execution.
+In a Petri-Net representation, the Sequence Pattern is depicted using a series of interconnected places and transitions. Each place represents the completion of an activity, and the transitions represent the triggers for moving to the next activity. Tokens flow through the places, indicating the progress of the execution.
 
 ![image](https://github.com/sanjasm/PetriNetConvertingToPASS/assets/120507810/68c792d6-5a15-4891-ab8c-4373a19a0d8d)
 
