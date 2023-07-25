@@ -51,22 +51,22 @@ In the provided example image of the SID, we can see Subject A and Subject B, re
 
 ### States & Transitions
 
-In the context of the Subject Behavior Diagrams (SBDs), states and transitions play a crucial role in modeling the behavior and activities of individual subjects. Unlike the Subject Interaction Diagram (SID), which focuses on the interaction between subjects, the SBDs provide a detailed view of how each subject behaves within the process.
+In Subject Behavior Diagrams (SBDs), so-called states and transitions play a crucial role when modeling the behavior and activities of individual subjects. Unlike the Subject Interaction Diagram (SID), which focuses on the interaction between subjects, the SBDs provide a detailed view of how each subject behaves within a process.
 
 
 <img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/ace38f3d-64c3-428a-845c-e074ae08a58e" alt="PASS_Components_States_Transitions" width="800">
 
 ### States
-There are three types of states that can be observed in the SBDs: Do States, Send States, and Receive States. The Do States are represented by yellow states and indicate the activities or tasks that a subject performs internally. These states capture the specific actions or operations carried out by the subject within the process. Send States, depicted in green, represent the points where a subject initiates the sending of a message to another subject. Receive States, shown in red, represent the points where a subject expects to receive a message from another subject.
+There are three types of states that can be observed in SBDs: Do States, Send States, and Receive States. Do States are represented by yellow boxes and indicate the activities or tasks that a subject performs internally or on their own. These states capture the specific actions or operations carried out by the subject within the process without external interaction. Send States, depicted usally with green boxes, represent the points where a subject initiates the sending of a message to another subject. Receive States, here shown as red boxes, represent the points where a subject expects to receive a message from another subject.
 
 ### Transitions
-Transitions in the SBDs connect different states and represent the flow of the process. They define the conditions or criteria that must be satisfied for a subject to transition from one state to another. Transitions can be categorized into three types: DO Transitions, Send Transitions, and Receive Transitions.
+Transitions in SBDs connect different states and represent the flow of the process. On them defined are the conditions or criteria that must be satisfied for a subject to transition from one state to another. Transitions can be categorized into three types: DO Transitions, Send Transitions, and Receive Transitions.
 
-* DO Transitions: These transitions connect a Do State to an other State and define the conditions that need to be met for a subject to move from one activity to another within its internal behavior.
+* DO Transitions: These transitions connect a Do State to an other State and define the conditions that need to be met for a subject to move from one activity to another within its internal behavior. Usually described is a (conditional) result or outcome of a Do-State that is necessary to travers a given transition. In simple cases with only one outgoing transition this might be a simple "done". In other cases it may be a more complex description to differentiate on condition from the condition of another Do-Transition originating from the same stae.
 
-* Send Transitions: These transitions connect a Send State to an other State and represent the conditions that must be fulfilled for a subject to send a message to another subject.
+* Send Transitions: These transitions connect a Send State to an other State and represent the conditions that must be fulfilled for a subject to transtion to the next state. Usually that menas to send a specific message to another subject. Note that Send States should have only one outgoing Send Transition. 
 
-* Receive Transitions: These transitions link Receive State to an other State and specify the conditions that need to be satisfied for a subject to receive a message from another subject.
+* Receive Transitions: These transitions link Receive State to an other State and specify the conditions that need to be satisfied for a subject to transtion to the next state. For Receive States this means to being able to receive a specific message from another subject. With multiple outoing Receive Transtions from a Receive State one can be choosen arbitrarily if both Message could be received during execution. 
 
 By utilizing states and transitions, the SBDs provide a comprehensive representation of how subjects interact, execute activities, and exchange information within the process.
 
