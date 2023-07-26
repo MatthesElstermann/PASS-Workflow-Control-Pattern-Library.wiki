@@ -20,7 +20,7 @@ The Subject Interaction Diagram (SID) provides an overview of the collaboration 
 
 ### Subject Behavior Diagram (SBD)
 
-The Subject Behavior Diagram (SBD) focuses on the behavior and activities of individual subjects. It provides a detailed view of each subject's activities, decisions, and interactions within the process. The SBD captures the sequential, parallel, and conditional behavior of subjects, allowing for a granular representation of their activities and responsibilities.
+The Subject Behavior Diagram (SBD) focuses on the behavior and activities of individual subjects. It provides a detailed view of each subject's activities, decisions, and interactions within the process. The SBD captures the sequential, parallel, and conditional behavior of subjects, allowing for a granular representation of their activities and responsibilities. It's important to note that every subject from the Subject Interaction Diagram (SID) has a corresponding Subject Behavior Diagram (SBD), except for Interface subjects.
 
 By combining the SID and SBD, PASS enables a comprehensive representation of complex business processes, considering both the collaboration between subjects and the behavior of individual actors.
 
@@ -35,9 +35,9 @@ The image showcases different types of subjects in the PASS modeling language: S
 
 
 * **Subject**: Represents an individual actor or participant in the process. Each subject has its own set of activities, resources, and data.
-* **Multi-Subject**: Represents multiple instances of a subject with the same role or type. It allows for the modeling of parallel activities involving multiple participants. Multi-Subject refers to multiple instances of the same subject type.
-* **Interface Subject**: Represents an abstract or interface role that can be implemented by multiple subjects. It defines a common set of activities and behaviors that subjects implementing the interface should adhere to. Interface Subjects do not have a Subject Behavior Diagram (SBD) as it may not be necessary or has already been described elsewhere, or due to its complexity.
-* **Interface Multi-Subject**: Represents multiple instances of subjects implementing the same interface. It allows for the modeling of parallel activities involving multiple subjects that share a common interface.
+* **Multi-Subject**: Represents multiple instances of a subject with the same role or type.
+* **Interface Subject**: Interface Subjects function in the SID the same way as normal Subjects do, but they don't have a Subject Behavior Diagram (SBD). This is because the SBD might be described elsewhere, not relevant for analysis, or too complex.
+* **Interface Multi-Subject**: Interface Multi-Subjects function in the SID the same way as normal Multi-Subjects do, but they don't have a Subject Behavior Diagram (SBD). This is because the SBD might be described elsewhere, not relevant for analysis, or too complex.
 
 The use of different subject types in the PASS modeling language provides flexibility and enables the representation of complex process scenarios involving various actors and their interactions
 
@@ -51,7 +51,7 @@ In the provided example image of the SID, we can see Subject A and Subject B, re
 
 ### States & Transitions
 
-In Subject Behavior Diagrams (SBDs), so-called states and transitions play a crucial role when modeling the behavior and activities of individual subjects. Unlike the Subject Interaction Diagram (SID), which focuses on the interaction between subjects, the SBDs provide a detailed view of how each subject behaves within a process.
+In Subject Behavior Diagrams (SBDs), so-called states and transitions play a crucial role when modeling the behavior and activities of individual subjects. Unlike the Subject Interaction Diagram (SID), which focuses on the interaction between subjects, the SBDs provide a detailed view of how the corresponding subject behaves within a process.
 
 
 <img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/ace38f3d-64c3-428a-845c-e074ae08a58e" alt="PASS_Components_States_Transitions" width="800">
@@ -60,9 +60,9 @@ In Subject Behavior Diagrams (SBDs), so-called states and transitions play a cru
 There are three types of states that can be observed in SBDs: Do States, Send States, and Receive States. Do States are represented by yellow boxes and indicate the activities or tasks that a subject performs internally or on their own. These states capture the specific actions or operations carried out by the subject within the process without external interaction. Send States, depicted usally with green boxes, represent the points where a subject initiates the sending of a message to another subject. Receive States, here shown as red boxes, represent the points where a subject expects to receive a message from another subject.
 
 ### Transitions
-Transitions in SBDs connect different states and represent the flow of the process. On them defined are the conditions or criteria that must be satisfied for a subject to transition from one state to another. Transitions can be categorized into three types: DO Transitions, Send Transitions, and Receive Transitions.
+Transitions in SBDs connect different states and represent the flow of the process. On them defined are the conditions or criteria that must be satisfied for a subject to transition from one state to another. Transitions can be categorized into three types: D Transitions, Send Transitions, and Receive Transitions.
 
-* DO Transitions: These transitions connect a Do State to an other State and define the conditions that need to be met for a subject to move from one activity to another within its internal behavior. Usually described is a (conditional) result or outcome of a Do-State that is necessary to travers a given transition. In simple cases with only one outgoing transition this might be a simple "done". In other cases it may be a more complex description to differentiate on condition from the condition of another Do-Transition originating from the same stae.
+* Do Transitions: These transitions connect a Do State to an other State and define the conditions that need to be met for a subject to move from one activity to another within its internal behavior. Usually described is a (conditional) result or outcome of a Do-State that is necessary to travers a given transition. In simple cases with only one outgoing transition this might be a simple "done". In other cases it may be a more complex description to differentiate on condition from the condition of another Do-Transition originating from the same stae.
 
 * Send Transitions: These transitions connect a Send State to an other State and represent the conditions that must be fulfilled for a subject to transtion to the next state. Usually that menas to send a specific message to another subject. Note that Send States should have only one outgoing Send Transition. 
 
