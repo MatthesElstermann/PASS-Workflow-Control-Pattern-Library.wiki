@@ -31,7 +31,7 @@ PASS comprises several core components that define the structure and behavior of
 ### Subjects 
 The image showcases different types of subjects in the PASS modeling language: Subject, Multi-Subject, Interface Subject, and Interface Multi-Subject. These subjects represent actors or participants involved in a business process
 
-   <img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/7827d06f-378b-4658-901a-d09f5d106478" alt="PASS_Components_Subjects" style="max-width: 5%; height: auto;" />
+   <img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/PASS/PASS_Components_Subjects.png?raw=true" alt="PASS_Components_Subjects" style="max-width: 5%; height: auto;" />
 
 
 * **Subject**: Represents an individual actor or participant in the process. Each subject has its own set of activities, resources, and data.
