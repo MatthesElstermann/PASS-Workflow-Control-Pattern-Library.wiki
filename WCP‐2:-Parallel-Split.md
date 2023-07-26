@@ -6,7 +6,7 @@
 ## Petri-Net Representation
 
 
-![image](https://github.com/sanjasm/PetriNetConvertingToPASS/assets/120507810/68c792d6-5a15-4891-ab8c-4373a19a0d8d)
+[insert image]
 
 ***
 
