@@ -45,7 +45,7 @@ The use of different subject types in the PASS modeling language provides flexib
 ### Messages
 Enable communication and exchange of information between subjects.
 
-<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/fafdeca6-1d31-4b15-a2c8-9d05678a54d7" alt="PASS_Components_Messages" style="max-width: 60%; height: auto;" />
+<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/fafdeca6-1d31-4b15-a2c8-9d05678a54d7" alt="PASS_Components_Messages" style="max-width: 30%; height: auto;" />
 
 In the provided example image of the SID, we can see Subject A and Subject B, representing two subjects involved in a process. The diagram showcases Subject A sending Subject B a message labeled "Message".
 
