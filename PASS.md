@@ -31,7 +31,7 @@ PASS comprises several core components that define the structure and behavior of
 ### Subjects 
 The image showcases different types of subjects in the PASS modeling language: Subject, Multi-Subject, Interface Subject, and Interface Multi-Subject. These subjects represent actors or participants involved in a business process
 
-   <img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/PASS/PASS_Components_Subjects.png?raw=true" alt="PASS_Components_Subjects" style="max-width: 100%; height: auto;" />
+   <img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/PASS/PASS_Components_Subjects.png?raw=true" alt="PASS_Components_Subjects" width = "700" >
 
 
 * **Subject**: Represents an individual actor or participant in the process. Each subject has its own set of activities, resources, and data.
@@ -45,7 +45,7 @@ The use of different subject types in the PASS modeling language provides flexib
 ### Messages
 Enable communication and exchange of information between subjects.
 
-<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/fafdeca6-1d31-4b15-a2c8-9d05678a54d7" alt="PASS_Components_Messages" style="max-width: 5%; height: auto;" />
+<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/PASS/PASS_Components_Messages.png?raw=true" alt="PASS_Components_Messages" width="400" >
 
 In the provided example image of the SID, we can see Subject A and Subject B, representing two subjects involved in a process. The diagram showcases Subject A sending Subject B a message labeled "Message".
 
@@ -54,7 +54,7 @@ In the provided example image of the SID, we can see Subject A and Subject B, re
 In Subject Behavior Diagrams (SBDs), so-called states and transitions play a crucial role when modeling the behavior and activities of individual subjects. Unlike the Subject Interaction Diagram (SID), which focuses on the interaction between subjects, the SBDs provide a detailed view of how the corresponding subject behaves within a process.
 
 
-<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/ace38f3d-64c3-428a-845c-e074ae08a58e" alt="PASS_Components_States_Transitions" style="max-width: 60%; height: auto;" />
+<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/PASS/PASS_Components_States_Transitions.png?raw=true" alt="PASS_Components_States_Transitions" width="700" >
 
 ### States
 There are three types of states that can be observed in SBDs: Do States, Send States, and Receive States. Do States are represented by yellow boxes and indicate the activities or tasks that a subject performs internally or on their own. These states capture the specific actions or operations carried out by the subject within the process without external interaction. Send States, depicted usally with green boxes, represent the points where a subject initiates the sending of a message to another subject. Receive States, here shown as red boxes, represent the points where a subject expects to receive a message from another subject.
