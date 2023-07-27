@@ -13,7 +13,9 @@ WCP-3, Synchronization, involves merging two or more parallel branches into a si
 
 
 ## PASS Representation
+In PASS, the Synchronization always involves at least two subjects, as per the convention in the Subject Behavior Diagram (SBD) where all decisions are modeled as Exclusive Or decisions. In cases where there is only one subject, it is possible to achieve a form of Synchronization by employing a prior Parallel Split through a Choice Segment. However, it is important to note that this is considered a Pseudo Parallel Split, as discussed in [WCP-2 Variation 3].(https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%902:-Parallel-Split#pass-variation-3-pseudo-parallel-split-with-choice-segment-and-subsequent-synchronization-wcp-3).
 
+In PASS, we can generally distinguish between three variations of the Synchronization: [Synchronization Across 2 Subjects](link), [Synchronization Across 3 Subjects](link), and [Synchronization with one Subject, preceded by a Pseudo Parallel Split through ChoiceSegment](link).
 
 ### PASS Variation 1: Synchronization Across 2 Subjects
 
