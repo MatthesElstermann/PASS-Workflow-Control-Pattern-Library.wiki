@@ -39,7 +39,7 @@ In this model, three subjects are involved, and the Parallel Split is initiated 
 
 [insert image]
 
-In the model depicted above you can see another model in PASS involving only one subject. The Parallel Split is achieved through the ChoiceSegment. However, it is considered a Pseudo Parallel Split because it should be used with caution, and it is not commonly employed in practice. Nevertheless, for the sake of completeness, we include it. Additionally, this model combines two workflow control patterns, including [WCP-3](link) through the subsequent synchronization.
+In the model depicted above you can see another model in PASS involving only one subject. The Parallel Split is achieved through the ChoiceSegment. However, it is considered a Pseudo Parallel Split because it should be used with caution, and it is not commonly employed in practice. Nevertheless, for the sake of completeness, we include it. Additionally, this model combines two workflow control patterns, including [WCP-3](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%903:-Synchronization) through the subsequent synchronization.
 ## Discussion
 
 "WCP-2 is widely utilized and also applied within PASS. However, caution should be exercised when using the Choice Segment to achieve the Parallel Split, as it is not commonly employed for this purpose, as depicted in [Variation 3](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%902:-Parallel-Split#pass-variation-3-pseudo-parallel-split-with-choice-segment-and-subsequent-synchronization-wcp-3)."
