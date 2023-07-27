@@ -34,7 +34,7 @@ In this model, three subjects are visible. Subject 3 receives messages sequentia
 
 [insert image]
 
-The model is the same as [Variation 3: Pseudo Split in WCP-2](link). However, this time, we are focusing on the back part, namely the synchronization. Information about the front part of the Parallel Splits can be found [here](link). In this model, the Control Flow is separated using the Choice Segment and eventually synchronized again through the same Choice Segment. However, it is essential to be cautious with this model, as the Choice Segment is not truly executed in parallel.
+The model is the same as [Variation 3: Pseudo Split in WCP-2](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%902:-Parallel-Split#pass-variation-3-pseudo-parallel-split-with-choice-segment-and-subsequent-synchronization-wcp-3). However, this time, we are focusing on the back part, namely the synchronization. Information about the front part of the Parallel Splits can be found [here](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%902:-Parallel-Split#pass-variation-3-pseudo-parallel-split-with-choice-segment-and-subsequent-synchronization-wcp-3). In this model, the Control Flow is separated using the Choice Segment and eventually synchronized again through the same Choice Segment. However, it is essential to be cautious with this model, as the Choice Segment is not truly executed in parallel.
 
 ## Discussion
 
