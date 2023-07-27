@@ -15,9 +15,9 @@ The original WCP-2 is depicted wrong.
 (Source: http://www.workflowpatterns.com/patterns/control/basic/wcp1.php)
 
 ## PASS Representation
-In PASS, the Parallel Split always involves at least two subjects, as per the convention in the Subject Behavior Diagram (SBD) where all decisions are modeled as Exclusive Or decisions. With only one subject, it would be possible to achieve a parallel-like behavior using a Choice Segment, but this is considered a Pseudo Parallel Split, which will be further explained in Variation 3.
+In PASS, the Parallel Split always involves at least two subjects, as per the convention in the Subject Behavior Diagram (SBD) where all decisions are modeled as Exclusive Or decisions. With only one subject, it would be possible to achieve a parallel-like behavior using a Choice Segment, but this is considered a Pseudo Parallel Split, which will be further explained in [Variation 3](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%902:-Parallel-Split#pass-variation-3-pseudo-parallel-split-with-choice-segment-and-subsequent-synchronization-wcp-3).
 
-In PASS, we can generally distinguish between three variations of the Parallel Split: [Parallel Split Across 2  Subjects with Message Exchange](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%902:-Parallel-Split#pass-variation-1-parallel-split-across-2-subjects-with-message-exchange), [Parallel Split with Concurrent Processes: Initiating Parallel Activities](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%902:-Parallel-Split#pass-variation-2-parallel-split-with-concurrent-processes-initiating-parallel-activities), and [Pseudo Parallel Split with Choice Segment and subsequent Synchronization (WCP-3)](link).
+In PASS, we can generally distinguish between three variations of the Parallel Split: [Parallel Split Across 2  Subjects with Message Exchange](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%902:-Parallel-Split#pass-variation-1-parallel-split-across-2-subjects-with-message-exchange), [Parallel Split with Concurrent Processes: Initiating Parallel Activities](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%902:-Parallel-Split#pass-variation-2-parallel-split-with-concurrent-processes-initiating-parallel-activities), and [Pseudo Parallel Split with Choice Segment and subsequent Synchronization (WCP-3)](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%902:-Parallel-Split#pass-variation-3-pseudo-parallel-split-with-choice-segment-and-subsequent-synchronization-wcp-3).
 
 ### PASS Variation 1: Parallel Split Across 2 Subjects with Message Exchange 
 
@@ -42,7 +42,7 @@ In this model, three subjects are involved, and the Parallel Split is initiated 
 In the model depicted above you can see another model in PASS involving only one subject. The Parallel Split is achieved through the ChoiceSegment. However, it is considered a Pseudo Parallel Split because it should be used with caution, and it is not commonly employed in practice. Nevertheless, for the sake of completeness, we include it. Additionally, this model combines two workflow control patterns, including [WCP-3](link) through the subsequent synchronization.
 ## Discussion
 
-"WCP-2 is widely utilized and also applied within PASS. However, caution should be exercised when using the Choice Segment to achieve the Parallel Split, as it is not commonly employed for this purpose, as depicted in [Variation 3](link)."
+"WCP-2 is widely utilized and also applied within PASS. However, caution should be exercised when using the Choice Segment to achieve the Parallel Split, as it is not commonly employed for this purpose, as depicted in [Variation 3](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%902:-Parallel-Split#pass-variation-3-pseudo-parallel-split-with-choice-segment-and-subsequent-synchronization-wcp-3)."
 
 
 
