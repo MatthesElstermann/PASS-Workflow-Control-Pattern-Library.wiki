@@ -36,7 +36,7 @@
     - [WCP-1: Sequence Pattern](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%901:-Sequence-Pattern)
     - [WCP-2: Parallel Split](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%902:-Parallel-Split)
     - [WCP-3: Synchronization](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%903:-Synchronization)
-    - [WCP-4: Exclusive Choice](Converting-Petri-Nets-to-PASS/WCP-4-Exclusive-Choice)
+    - [WCP-4: Exclusive Choice](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%904:-Exclusive-Choice)
     - [WCP-5: Simple Merge](Converting-Petri-Nets-to-PASS/WCP-5-Simple-Merge)
 
    </details>
