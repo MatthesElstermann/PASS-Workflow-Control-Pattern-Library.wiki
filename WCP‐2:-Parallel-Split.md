@@ -17,7 +17,7 @@ The original WCP-2 is depicted wrong.
 ## PASS Representation
 In PASS, the Parallel Split always involves at least two subjects, as per the convention in the Subject Behavior Diagram (SBD) where all decisions are modeled as Exclusive Or decisions. With only one subject, it would be possible to achieve a parallel-like behavior using a Choice Segment, but this is considered a Pseudo Parallel Split, which will be further explained in Variation 3.
 
-In PASS, we can generally distinguish between three variations of the Parallel Split: [Parallel Split Across 2 Subjects with Message Exchange](, Variation 2, and Pseudo Parallel Split with Choice Segment.
+In PASS, we can generally distinguish between three variations of the Parallel Split: [Parallel Split Across 2 Subjects with Message Exchange](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%902:-Parallel-Split#pass-variation-1-parallel-split-across-2-subjects-with-message-exchange), Variation 2, and Pseudo Parallel Split with Choice Segment.
 
 ### PASS Variation 1: Parallel Split Across 2 Subjects with Message Exchange 
 
