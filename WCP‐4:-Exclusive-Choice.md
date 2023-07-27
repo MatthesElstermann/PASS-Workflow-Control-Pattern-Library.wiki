@@ -13,7 +13,7 @@ The Exclusive Choice pattern is a branching mechanism where the control flow div
 
 
 ## PASS Representation
-
+Pass Exclusive Choice already works with a single subject since when two transitions originate from a state, they are always mutually exclusive. Due to this characteristic of the modeling language, these Exclusive Choice patterns are straightforward to model. The following presents three variations to get a better understanding of it: [Exclusive Choice within a Subject](link), [Exclusive Choice Across 3 Subjects with Message Routing](link) and [Exclusive Choice among 3 Subjects Using a Receive State](link).
 
 
 
