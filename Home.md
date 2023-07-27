@@ -1,5 +1,5 @@
 # Welcome to the PASS Workflow Control Pattern Library
-The PASS Workflow Control Pattern Library is a comprehensive guide that aims to bridge the gap between Petri Nets and the Parallel Activity Specification Schema (PASS). In this documentation, we provide a detailed translation of Petri Nets into PASS, showcasing the capabilities of both modeling languages. Our goal is to help readers navigate the world of PASS modeling language more easily.
+A library that shows how to implement the Worflow Control Pattern of van der Aalst in the subject-oriented modelling language that is the Parallel Activity Specification Schema (PASS). Our goal is to help readers navigate the world of PASS modeling language more easily.
 
 ## What are Workflow Control Patterns (WCPs)?
 The original set of 43 Workflow Control Patterns (WCPs) was proposed by Wil van der Aalst, a renowned expert in the field of business process management. These patterns represent common control-flow structures found in various business processes. According to van der Aalst, if a process modeling language is capable of expressing these 43 Workflow Control Patterns, it is considered a fully-fledged modeling language. Such a language provides the necessary expressive power to describe a wide range of process behaviors and scenarios effectively.
