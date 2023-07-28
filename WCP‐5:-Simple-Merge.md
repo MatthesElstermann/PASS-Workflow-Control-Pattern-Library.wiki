@@ -16,7 +16,8 @@ Simple Merge refers to the convergence of two or more branches into a single sub
 
 ## PASS Representation
 
-In PASS, the Simple Merge pattern can be modeled even with just one subject, requiring only two distinct paths converging into a single point(path). In the following, two variations of the pattern are illustrated: [Simple Merge within a Subject](link) and [Simple Merge Across 3 Subjects with Message Routing](link).
+In PASS, the Simple Merge pattern can be modeled even with just one subject, requiring only two distinct paths converging into a single point(path). In the following, two variations of the pattern are illustrated: [Simple Merge within a Subject](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%905:-Simple-Merge#pass-variation-1-simple-merge-within-a-subject) and [Simple Merge Across 3 Subjects with Message Routing](User
+https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%905:-Simple-Merge#pass-variation-2-simple-merge-across-3-subjects-with-message-routing).
 
 
 
@@ -30,7 +31,7 @@ This model showcases the simplest variation of the Simple Merge pattern, involvi
 [insert image]
 
 
-In this model, three subjects are depicted in the SID. The subjects that send messages to Subject 3 are modeled as Interface Subjects since their internal behavior is not relevant for illustrating the WCP-3. However, it should be clear that these Interface Subjects do have internal behavior as they are responsible for sending the message to Subject 3. In Subject 3, the control flows are then merged through the Receive State (Simple Merge). Unlike [Variation 1](link), the Simple Merge in this model is cross-subject, as the original control flows are located within the Interface Subjects.
+In this model, three subjects are depicted in the SID. The subjects that send messages to Subject 3 are modeled as Interface Subjects since their internal behavior is not relevant for illustrating the WCP-3. However, it should be clear that these Interface Subjects do have internal behavior as they are responsible for sending the message to Subject 3. In Subject 3, the control flows are then merged through the Receive State (Simple Merge). Unlike [Variation 1](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%905:-Simple-Merge#pass-variation-1-simple-merge-within-a-subject), the Simple Merge in this model is cross-subject, as the original control flows are located within the Interface Subjects.
 
 
 ***
