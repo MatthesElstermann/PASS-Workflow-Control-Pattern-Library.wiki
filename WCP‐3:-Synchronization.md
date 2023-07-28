@@ -27,7 +27,9 @@ In the model above, two subjects can be seen with a message exchange from Subjec
 
 ### PASS Variation 2: Synchronization Across 3 Subjects
 
-<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/Basic-Control-Flow-Patterns/WCP-3/wiki/WCP-3_Variation2_Overview.png?raw=true" alt="WCP-1_Variation1_Overview" width="800">
+<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/Basic-Control-Flow-Patterns/WCP-3/wiki/WCP-3_Variation2_Overview.png?raw=true" alt="WCP-1_Variation1_Overview" width="600">
+
+
 In this model, three subjects are visible. Subject 3 receives messages sequentially from Subject 1 and Subject 2. Afterward, the Control Flow continues in Subject 3, and the other two subjects reach their End States. Thus, synchronization occurs again using the Send State and Receive State linkage, specifically within Subject 3! The main difference from [Variation 1](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%903:-Synchronization#pass-variation-1-synchronization-across-2-subjects) is that, in this case, two Control Flows are synchronized again, but this time, the ongoing Control Flow takes place within a new subject.
 
 
