@@ -5,7 +5,6 @@ WCP-2, also known as "Parallel Split," is a basic control flow pattern that repr
 
 ## Petri-Net Representation
 
-The original WCP-2 is depicted wrong.
 [insert image]
 
 ***
