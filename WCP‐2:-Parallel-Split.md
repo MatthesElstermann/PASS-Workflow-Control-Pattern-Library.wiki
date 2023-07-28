@@ -22,7 +22,7 @@ In PASS, we can generally distinguish between three variations of the Parallel S
 ### PASS Variation 1: Parallel Split Across 2 Subjects with Message Exchange 
 
 
-[insert image]
+<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/Basic-Control-Flow-Patterns/WCP-2/wiki/WCP-2_Variation1_Overview.png?raw=true" alt="WCP-1_Variation1_Overview" width="800">
 
 
 This image showcases the "Parallel Split with Message Exchange", a process modeled in PASS involving two subjects engaged in a message exchange. In this scenario, Subject 2 sends a message to Subject 1, leading to a parallel split in the process. After receiving the message, Subject 1 starts its own activities simultaneously with Subject 2's ongoing tasks. This process demonstrates the concurrent execution of activities between the two subjects, enabled by the message exchange and the parallel split pattern.
@@ -31,13 +31,13 @@ This image showcases the "Parallel Split with Message Exchange", a process model
 
 
 
-[insert image]
+<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/Basic-Control-Flow-Patterns/WCP-2/wiki/WCP-2_Variation2_Overview.png?raw=true" alt="WCP-1_Variation1_Overview" width="800">
 
 In this model, three subjects are involved, and the Parallel Split is initiated by Subject 1. Subject 1 has two Send States in succession, sending messages to the other two subjects in sequence. Upon receiving the messages, Subject 2 and Subject 3 start their processes concurrently. The activities of Subject 2 and Subject 3 run in parallel.
 
 ### PASS Variation 3: Pseudo Parallel Split with Choice Segment and subsequent Synchronization (WCP-3)
 
-[insert image]
+<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/Basic-Control-Flow-Patterns/WCP-2/wiki/WCP-2_Variation3_Overview.png?raw=true" alt="WCP-1_Variation1_Overview" width="800">
 
 In the model depicted above you can see another model in PASS involving only one subject. The Parallel Split is achieved through the ChoiceSegment. However, it is considered a Pseudo Parallel Split because the execution is not parallel. Nevertheless, for the sake of completeness, we include it. Additionally, this model combines two workflow control patterns, including [WCP-3](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%903:-Synchronization) through the subsequent synchronization.
 ## Discussion
