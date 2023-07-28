@@ -16,8 +16,7 @@ Simple Merge refers to the convergence of two or more branches into a single sub
 
 ## PASS Representation
 
-In PASS, the Simple Merge pattern can be modeled even with just one subject, requiring only two distinct paths converging into a single point(path). In the following, two variations of the pattern are illustrated: [Simple Merge within a Subject](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%905:-Simple-Merge#pass-variation-1-simple-merge-within-a-subject) and [Simple Merge Across 3 Subjects with Message Routing](User
-https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%905:-Simple-Merge#pass-variation-2-simple-merge-across-3-subjects-with-message-routing).
+In PASS, the Simple Merge pattern can be modeled even with just one subject, requiring only two distinct paths converging into a single point(path). In the following, two variations of the pattern are illustrated: [Simple Merge within a Subject](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%905:-Simple-Merge#pass-variation-1-simple-merge-within-a-subject) and [Simple Merge Across 3 Subjects with Message Routing](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%905:-Simple-Merge#pass-variation-2-simple-merge-across-3-subjects-with-message-routing).
 
 
 
