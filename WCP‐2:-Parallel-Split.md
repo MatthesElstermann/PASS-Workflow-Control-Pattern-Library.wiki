@@ -31,7 +31,7 @@ This image showcases the "Parallel Split with Message Exchange", a process model
 
 
 
-<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/Basic-Control-Flow-Patterns/WCP-2/wiki/WCP-2_Variation2_Overview.png?raw=true" alt="WCP-1_Variation1_Overview" width="800">
+<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/Basic-Control-Flow-Patterns/WCP-2/wiki/WCP-2_Variation2_Overview.png?raw=true" alt="WCP-1_Variation1_Overview" width="700">
 
 In this model, three subjects are involved, and the Parallel Split is initiated by Subject 1. Subject 1 has two Send States in succession, sending messages to the other two subjects in sequence. Upon receiving the messages, Subject 2 and Subject 3 start their processes concurrently. The activities of Subject 2 and Subject 3 run in parallel.
 
