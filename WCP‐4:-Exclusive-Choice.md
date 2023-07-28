@@ -21,20 +21,26 @@ https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/
 
 
 ### PASS Variation 1: Exclusive Choice within a Subject
-[insert image]
+<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/Basic-Control-Flow-Patterns/WCP-4/wiki/WCP-4_Variation1_Overview.png?raw=true" alt="WCP-1_Variation1_Overview" width="500">
+
+
 This is the first variation of WCP-4 and also the simplest, as it consists of a single subject, and the pattern is represented within the internal behavior of that subject. The subject behavior diagram (SBD) consists only of DO States, and from the first DO State (the Start State), two transitions lead to two different states. Due to the characteristic of the modeling language that these transitions are mutually exclusive, fulfilling the condition of either one determines which Control Flow to follow.
 
 
 ### PASS Variation 2: Exclusive Choice Across 3 Subjects with Message Routing
 
-[insert image]
+<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/Basic-Control-Flow-Patterns/WCP-4/wiki/WCP-4_Variation2_Overview.png?raw=true" alt="WCP-1_Variation1_Overview" width="650">
+
+
 The Exclusive Choice in [Variation 1](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%904:-Exclusive-Choice#pass-variation-1-exclusive-choice-within-a-subject) is fundamentally identical to that in this variation. The dynamic exclusive decision is also made using the DO State (Start State) with two transitions. The difference from Variation 1 is that after the Exclusive Choice, there is a Send State that directs the Control Flow to one of the two subjects that can potentially receive a message. Essentially, it represents the Sequence Pattern across two subjects.
 
 
 
 ### PASS Variation 3: Exclusive Choice among 3 Subjects Using a Receive State
 
-[insert image]
+<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/Basic-Control-Flow-Patterns/WCP-4/wiki/WCP-4_Variation3_Overview.png?raw=true" alt="WCP-1_Variation1_Overview" width="400">
+
+
 This variation includes two Interface Subjects that send a message to Subject 1. These are modeled as Interface Subjects because their internal behavior is not crucial for describing the Exclusive Choice Pattern. The Exclusive Choice is achieved through the Receive State, which has two outgoing transitions. Depending on which message is received, the Control Flow follows either one path or the other
 
 
