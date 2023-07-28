@@ -1,1 +1,38 @@
 # WCP-5: Simple Merge
+
+
+
+## Description
+Simple Merge refers to the convergence of two or more branches into a single subsequent branch. Each activation of an incoming branch leads to the thread of control being passed to the subsequent branch. The Simple Merge pattern allows for the merging of multiple distinct branches without synchronizing them¹.
+
+## Petri-Net Representation
+
+
+[insert image]
+
+***
+
+
+
+## PASS Representation
+
+In PASS, the Simple Merge pattern can be modeled even with just one subject, requiring only two distinct paths converging into a single point(path). In the following, two variations of the pattern are illustrated: [Simple Merge within a Subject](link) and [Simple Merge Across 3 Subjects with Message Routing](link).
+
+
+
+### PASS Variation 1: Simple Merge within a Subject
+[insert image]
+
+This model showcases the simplest variation of the Simple Merge pattern, involving only one subject. The Simple Merge pattern is implemented in the internal behavior of the subject (in the SBD).
+
+### PASS Variation 2: Simple Merge Across 3 Subjects with Message Routing
+
+[insert image]
+
+
+In this model, three subjects are depicted in the SID. The subjects that send messages to Subject 3 are modeled as Interface Subjects since their internal behavior is not relevant for illustrating the WCP-3. However, it should be clear that these Interface Subjects do have internal behavior as they are responsible for sending the message to Subject 3. In Subject 3, the control flows are then merged through the Receive State (Simple Merge). Unlike [Variation 1](link), the Simple Merge in this model is cross-subject, as the original control flows are located within the Interface Subjects.
+
+
+***
+
+[1] "Workflow Control Patterns." Workflow Patterns. Retrieved July 27, 2023, from https://www.workflowpatterns.com
