@@ -19,20 +19,20 @@ In PASS, we can generally distinguish between three variations of the Synchroniz
 
 ### PASS Variation 1: Synchronization Across 2 Subjects
 
-[insert image]
+<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/Basic-Control-Flow-Patterns/WCP-3/wiki/WCP-3_Variation1_Overview.png?raw=true" alt="WCP-1_Variation1_Overview" width="800">
+
 In the model above, two subjects can be seen with a message exchange from Subject 1 to Subject 2. The synchronization takes place within Subject 2 in this model, as there are initially two Control Flows, one in Subject 1 and the other in Subject 2. These are then synchronized using the Send State and Receive State linkage, so that the synchronization occurs within Subject 2, and the Control Flow continues from there.
 
 
 
 ### PASS Variation 2: Synchronization Across 3 Subjects
 
-[insert image]
+<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/Basic-Control-Flow-Patterns/WCP-3/wiki/WCP-3_Variation2_Overview.png?raw=true" alt="WCP-1_Variation1_Overview" width="800">
 In this model, three subjects are visible. Subject 3 receives messages sequentially from Subject 1 and Subject 2. Afterward, the Control Flow continues in Subject 3, and the other two subjects reach their End States. Thus, synchronization occurs again using the Send State and Receive State linkage, specifically within Subject 3! The main difference from [Variation 1](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%903:-Synchronization#pass-variation-1-synchronization-across-2-subjects) is that, in this case, two Control Flows are synchronized again, but this time, the ongoing Control Flow takes place within a new subject.
 
 
 ### PASS Variation 3: Synchronization with one Subject, preceded by a Pseudo Parallel Split through ChoiceSegment
-
-[insert image]
+<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/Basic-Control-Flow-Patterns/WCP-3/wiki/WCP-3_Variation3_Overview.png?raw=true" alt="WCP-1_Variation1_Overview" width="800">
 
 The model is the same as [Variation 3: Pseudo Split in WCP-2](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%902:-Parallel-Split#pass-variation-3-pseudo-parallel-split-with-choice-segment-and-subsequent-synchronization-wcp-3). However, this time, we are focusing on the back part, namely the synchronization. Information about the front part of the Parallel Splits can be found [here](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%902:-Parallel-Split#pass-variation-3-pseudo-parallel-split-with-choice-segment-and-subsequent-synchronization-wcp-3). In this model, the Control Flow is separated using the Choice Segment and eventually synchronized again through the same Choice Segment. However, it is essential to be cautious with this model, as the Choice Segment is not truly executed in parallel.
 
