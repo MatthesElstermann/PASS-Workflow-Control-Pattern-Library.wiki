@@ -27,11 +27,6 @@ In the model above, two subjects can be seen with a message exchange from Subjec
 
 ### PASS Variation 2: Synchronization Across 3 Subjects
 
-<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/Basic-Control-Flow-Patterns/WCP-3/wiki/WCP-3_Variation2_Overview.png?raw=true" alt="WCP-3_Variation2_Overview" width="600">
-
-
-***
-
 <img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/Basic-Control-Flow-Patterns/WCP-3/wiki/WCP-3_Variation2_Overview_quer.png?raw=true" alt="WCP-3_Variation2_Overview_quer" width="1000">
 
 
