@@ -22,13 +22,14 @@ https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/
 
 
 ### PASS Variation 1: Simple Merge within a Subject
-[insert image]
+
+<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/Basic-Control-Flow-Patterns/WCP-5/wiki/WCP-5_Variation1_Overview.png?raw=true" alt="WCP-5_Variation1_Overview" width="800">
 
 This model showcases the simplest variation of the Simple Merge pattern, involving only one subject. The Simple Merge pattern is implemented in the internal behavior of the subject (in the SBD). Furthermore, it's important to note that this Variation is an XOR-Join, since in PASS SBD's are always Exclusive Choice.
 
 ### PASS Variation 2: Simple Merge Across 3 Subjects with Message Routing
 
-[insert image]
+<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/Basic-Control-Flow-Patterns/WCP-5/wiki/WCP-5_Variation2_Overview.png?raw=true" alt="WCP-5_Variation2_Overview" width="650">
 
 
 In this model, three subjects are depicted in the SID. The subjects that send messages to Subject 3 are modeled as Interface Subjects since their internal behavior is not relevant for illustrating the WCP-3. However, it should be clear that these Interface Subjects do have internal behavior as they are responsible for sending the message to Subject 3. In Subject 3, the control flows are then merged through the Receive State (Simple Merge). Unlike [Variation 1](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%905:-Simple-Merge#pass-variation-1-simple-merge-within-a-subject), the Simple Merge in this model is cross-subject, as the original control flows are located within the Interface Subjects. Furthermore it's important to note that this is an Or-Join.
