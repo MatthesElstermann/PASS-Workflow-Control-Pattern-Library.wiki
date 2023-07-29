@@ -13,7 +13,7 @@ Petri Nets consist of several fundamental components that define the structure a
 
 <img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/PetriNet/PetriNet_Overview.png?raw=true" alt= "WCP-1_Variation2_Overview" width="700">
 
-- **Places**: In a Petri net, places are nodes that hold tokens representing different states or resources in a system.
+- **Places**: Nodes that hold tokens representing different states or resources in a system.
 - **Transitions**: Represent activities or events that cause state changes.
 - **Arcs**: Connect places and transitions, indicating the flow of tokens.
 - **Tokens**: Represent dynamically the current state of the control flow
