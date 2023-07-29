@@ -4,20 +4,19 @@ Petri nets were introduced in 1962 in the dissertation titled "Communication of 
 
 ## Introduction
 
-In its basic form, a Petri net is represented as a graph composed of two types of nodes called "places" (or "locations") and "transitions." The nodes are connected by directed edges, where an edge connects exactly one place to a transition or vice versa¹.
-
 In the context of business process modeling, Petri Nets offer a comprehensive tool for capturing and analyzing the flow of activities, decisions, and resources within a process. With their formal foundation, Petri Nets enable precise modeling and verification of system behavior.
 
 ## Components
+In its basic form, a Petri net is represented as a graph composed of two types of nodes called "places" and "transitions." The nodes are connected by directed arcs, where an arc connects exactly one place to a transition or vice versa¹.
 
 Petri Nets consist of several fundamental components that define the structure and behavior of a system. These components include:
 
 <img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/PetriNet/PetriNet_Overview.png?raw=true" alt= "WCP-1_Variation2_Overview" width="700">
 
-- **Places**: Represent states or conditions in a process.
+- **Places**: In a Petri net, places are nodes that hold tokens representing different states or resources in a system.
 - **Transitions**: Represent activities or events that cause state changes.
 - **Arcs**: Connect places and transitions, indicating the flow of tokens.
-- **Tokens**: Represent resources or entities and indicate the presence or absence of specific conditions.
+- **Tokens**: Represent dynamically the current state of the control flow
 
 By using these components, Petri Nets provide a visual representation of a system's behavior and dependencies.
 
@@ -29,7 +28,6 @@ Petri Nets support various modeling techniques that help capture different aspec
 - **Parallel Processes**: Modeling activities that can occur concurrently.
 - **Synchronization**: Capturing dependencies and coordination between multiple processes or components.
 - **Decision Points**: Modeling decision-making and branching paths.
-- **Resource Allocation**: Representing the allocation and availability of resources.
 
 These techniques allow for the representation of complex process behaviors and scenarios.
 
