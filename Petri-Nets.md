@@ -1,8 +1,10 @@
 # Petri Nets
 
-Petri Nets are a powerful mathematical modeling language used to represent and analyze concurrent and distributed systems. They provide a graphical notation for modeling systems with multiple components or processes that interact with each other.
+Petri nets were introduced in 1962 in the dissertation titled "Communication of Automata" by Karl Adam Petri. They are used to describe sequential, concurrent, as well as mutually independent processes and workflows.
 
 ## Introduction
+
+In its basic form, a Petri net is represented as a graph composed of two types of nodes called "places" (or "locations") and "transitions." The nodes are connected by directed edges, where an edge connects exactly one place to a transition or vice versa¹.
 
 In the context of business process modeling, Petri Nets offer a comprehensive tool for capturing and analyzing the flow of activities, decisions, and resources within a process. With their formal foundation, Petri Nets enable precise modeling and verification of system behavior.
 
