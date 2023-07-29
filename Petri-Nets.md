@@ -10,7 +10,7 @@ In the context of business process modeling, Petri Nets offer a comprehensive to
 
 Petri Nets consist of several fundamental components that define the structure and behavior of a system. These components include:
 
-<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/Basic-Control-Flow-Patterns/WCP-1:%20Sequence/wiki/WCP-1_Variation2_Overview.png?raw=true" alt= "WCP-1_Variation2_Overview" width="700">
+<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/PetriNet/PetriNet_Overview.png?raw=true" alt= "WCP-1_Variation2_Overview" width="700">
 
 - **Places**: Represent states or conditions in a process.
 - **Transitions**: Represent activities or events that cause state changes.
