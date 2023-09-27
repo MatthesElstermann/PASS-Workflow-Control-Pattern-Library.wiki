@@ -14,4 +14,4 @@ The Basic Control Flow Patterns comprises: WCP-1 to WCP-5. Each pattern represen
 * [WCP-5 Simple Merge](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%905:-Simple-Merge): This pattern corresponds to the merging of multiple process flows into a single flow. It represents a point where different paths in the process flow converge after branching, bringing the flow back together.
 
 
-These Basic Control Flow Patterns provide a foundation for modeling and analyzing the control flow aspects of business processes. By applying these patterns, process analysts can effectively represent various control flow scenarios and gain insights into process behaviors and dependencies
+These Basic Control Flow Patterns provide a foundation for modeling and analyzing the control flow aspects of business processes. By applying these patterns, process analysts can effectively represent various control flow scenarios and gain insight into process behaviors and dependencies
