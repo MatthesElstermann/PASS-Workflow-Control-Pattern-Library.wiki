@@ -19,7 +19,7 @@ In PASS, we can generally distinguish between three variations of the Synchroniz
 
 ### PASS Variation 1: Synchronization Across 2 Subjects
 
-![image]
+![image](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/Basic-Control-Flow-Patterns/WCP-3/wiki/WCP-3_Variation1_Overview.png?raw=true)
 
 In the model above, two subjects can be seen with a message exchange from Subject 1 to Subject 2. The synchronization takes place within Subject 2 in this model, as there are initially two Control Flows, one in Subject 1 and the other in Subject 2. These are then synchronized using the Send State and Receive State linkage, so that the synchronization occurs within Subject 2, and the Control Flow continues from there.
 
