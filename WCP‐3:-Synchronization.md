@@ -6,7 +6,7 @@ WCP-3, Synchronization, involves merging two or more parallel branches into a si
 ## Petri-Net Representation
 
 
-[insert image]
+![image](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/Basic-Control-Flow-Patterns/WCP-3/wiki/WCP-3_PetriNet.png?raw=true)
 
 ***
 
