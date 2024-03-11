@@ -5,7 +5,7 @@ WCP-2, also known as "Parallel Split," is a basic control flow pattern that repr
 
 ## Petri-Net Representation
 
-[insert image](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/Basic-Control-Flow-Patterns/WCP-2/wiki/WCP-2_PetriNet.png?raw=true)
+![insert image](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/Basic-Control-Flow-Patterns/WCP-2/wiki/WCP-2_PetriNet.png?raw=true)
 
 ***
 
