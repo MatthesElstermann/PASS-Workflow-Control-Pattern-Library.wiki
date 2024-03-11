@@ -8,7 +8,7 @@ Simple Merge refers to the convergence of two or more branches into a single sub
 ## Petri-Net Representation
 
 
-[insert image]
+![insert image](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/Basic-Control-Flow-Patterns/WCP-5/wiki/WCP-5_PetriNet.png?raw=true)
 
 ***
 
