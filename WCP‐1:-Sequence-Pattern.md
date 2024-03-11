@@ -7,7 +7,7 @@ The Sequence Pattern consists of a series of activities connected in a linear se
 ## Petri-Net Representation
 In a Petri-Net representation, the Sequence Pattern is depicted using a series of interconnected places and transitions. Each place represents the completion of an activity, and the transitions represent the triggers for moving to the next activity. Tokens flow through the places, indicating the progress of the execution.
 
-![image](https://github.com/sanjasm/PetriNetConvertingToPASS/assets/120507810/68c792d6-5a15-4891-ab8c-4373a19a0d8d)
+![image](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/Basic-Control-Flow-Patterns/WCP-1:%20Sequence/wiki/WCP-1_PetriNet.png?raw=true)
 
 ***
 
