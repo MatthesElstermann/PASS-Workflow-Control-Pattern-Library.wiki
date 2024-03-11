@@ -9,10 +9,6 @@ WCP-2, also known as "Parallel Split," is a basic control flow pattern that repr
 
 ***
 
-
-
-(Source: http://www.workflowpatterns.com/patterns/control/basic/wcp1.php)
-
 ## PASS Representation
 In PASS, the Parallel Split always involves at least two subjects, as per the convention in the Subject Behavior Diagram (SBD) where all decisions are modeled as Exclusive Or decisions. With only one subject, it would be possible to achieve a parallel-like behavior using a Choice Segment, but this is considered a Pseudo Parallel Split, which will be further explained in [Variation 3](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%902:-Parallel-Split#pass-variation-3-pseudo-parallel-split-with-choice-segment-and-subsequent-synchronization-wcp-3).
 
