@@ -13,11 +13,6 @@ Merging two or more branches to a single branch. The difference to WCP-7 is that
 ## Petri-Net Representation
 To have a look at the Petri-Net representations, visit the [workflowpatterns](http://www.workflowpatterns.com/patterns/control/) website
 
-
-***
-
-
-
 ## PASS Representation
 
 
