@@ -1,0 +1,1 @@
+# WCP-7: Structured Synchronizing Merge
