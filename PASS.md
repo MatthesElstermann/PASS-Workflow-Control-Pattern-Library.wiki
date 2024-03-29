@@ -1,5 +1,3 @@
-# Parallel Activity Specification Schema (PASS)
-
 The Parallel Activity Specification Schema (PASS) is a modeling language and framework designed to represent and analyze complex business processes. PASS provides a subject-oriented approach to process modeling, focusing on the interactions and collaborations between different subjects or actors involved in a process.
 
 ## Introduction
