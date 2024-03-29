@@ -2,11 +2,7 @@
 The Exclusive Choice pattern is a branching mechanism where the control flow diverges into multiple paths based on a decision mechanism. Only one path is chosen at runtime, determined by real-time conditions or inputs. This pattern allows for dynamic decision-making, leading to flexible and adaptive process execution¹.
 
 ## Petri-Net Representation
-
-
-[insert image]
-
-***
+To have a look at the petri net representation, visit the [workflowpatterns](http://www.workflowpatterns.com/patterns/control/basic/wcp4.php) website.
 
 
 
@@ -22,7 +18,7 @@ https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/
 <img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/Basic-Control-Flow-Patterns/WCP-4/wiki/WCP-4_Variation1_Overview.png?raw=true" alt="WCP-4_Variation1_Overview" width="500">
 
 
-This is the first variation of WCP-4 and also the simplest, as it consists of a single subject, and the pattern is represented within the internal behavior of that subject. The subject behavior diagram (SBD) consists only of DO States, and from the first DO State (the Start State), two transitions lead to two different states. Due to the characteristic of the modeling language that these transitions are mutually exclusive, fulfilling the condition of either one determines which Control Flow to follow.
+This is the first variation of WCP-4 and also the simplest, as it consists of a single subject, and the pattern is represented within the behavior of that subject. The subject behavior diagram (SBD) consists only of DO States, and from the first DO State (the Start State) two transitions lead to two different states. Due to the characteristic of the modeling language that these transitions are mutually exclusive, fulfilling the condition of either one determines which Control Flow to follow.
 
 
 ### PASS Variation 2: Exclusive Choice Across 3 Subjects with Message Routing
@@ -39,7 +35,7 @@ The Exclusive Choice in [Variation 1](https://github.com/MatthesElstermann/PASS-
 <img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/Basic-Control-Flow-Patterns/WCP-4/wiki/WCP-4_Variation3_Overview.png?raw=true" alt="WCP-4_Variation3_Overview" width="650">
 
 
-This variation includes two Interface Subjects that send a message to Subject 1. These are modeled as Interface Subjects because their internal behavior is not crucial for describing the Exclusive Choice Pattern. The Exclusive Choice is achieved through the Receive State, which has two outgoing transitions. Depending on which message is received, the Control Flow follows either one path or the other
+This variation includes two Interface Subjects that send a message to Subject 1. These are modeled as Interface Subjects because their behavior is not crucial for describing the Exclusive Choice Pattern. The Exclusive Choice is achieved through the Receive State, which has two outgoing transitions. Depending on which message is received, the Control Flow follows either one path or the other
 
 
 ***
