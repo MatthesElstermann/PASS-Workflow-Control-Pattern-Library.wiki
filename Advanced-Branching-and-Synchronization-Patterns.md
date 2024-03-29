@@ -1,15 +1,30 @@
-The "Advanced Branching and Synchronization" pattern group encompasses complex patterns involving a series of branching and merging of process paths. Given their frequent reflection in business processes, they are deemed highly significant. However, many orchestrated modeling notations do not always directly support these "Advanced Branching and Synchronization" patterns. This chapter abstractly describes these patterns and implements them through choreographed modeling, illustrated by practical examples.
+The "Advanced Branching and Synchronization" pattern group encompasses complex patterns involving a series of branching and merging of process paths. Given their frequent reflection in business processes, they are deemed highly significant. However, many orchestrated modeling notations do not always directly support these "Advanced Branching and Synchronization" patterns. This chapter abstractly describes these patterns and implements them through choreographed modeling, illustrated by practical examples.¹
 
 
-* [WCP-1 Sequence](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%901:-Sequence-Pattern): In this pattern, activities are executed sequentially, one after another, following a defined order. It represents a linear flow of activities where each activity depends on the successful completion of the previous one.
+* [WCP‐6: Multi‐Choice, WCP‐7: Structured Synchronizing Merge, WCP‐8: Multi Merge](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%906:-Multi%E2%80%90Choice,-WCP%E2%80%907:--Structured-Synchronizing-Merge,-WCP%E2%80%908:-Multi-Merge)
 
-* [WCP-2 Parallel Split](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%902:-Parallel-Split): This pattern enables parallel execution of activities. It represents a split in the process flow where multiple activities can be executed simultaneously, independent of each other.
+* [WCP-9: Structured Discriminator](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%909:-Structured-Discriminator)
 
-* [WCP-3 Synchronization](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%903:-Synchronization): This pattern is used to synchronize parallel branches in the process flow. It represents a join point where multiple parallel flows converge, ensuring that all parallel activities have completed before proceeding further.
+* [WCP-28: Blocking Discriminator](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%9028:-Blocking-Discriminator)
 
-* [WCP-4 Exclusive Choice](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%904:-Exclusive-Choice): In this pattern, a decision is made based on a condition, leading to different possible paths in the process flow. It represents a branching structure where only one of the available paths is selected based on the evaluation of conditions.
+* [WCP-29: Cancelling Discriminator](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%9029:-Cancelling-Discriminator)
 
-* [WCP-5 Simple Merge](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%905:-Simple-Merge): This pattern corresponds to the merging of multiple process flows into a single flow. It represents a point where different paths in the process flow converge after branching, bringing the flow back together.
+* [WCP-30: Structured Partial Joint](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%9030:-Structured-Partial-Join)
+
+* [WCP-31: Blocking Partial Joint](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%9031:-Blocking-Partial-Join)
+
+* [WCP-32: Cancelling Partial Join](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%9032:-Cancelling-Partial-Join)
+
+* [WCP-33: Generalised AND-Join](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%9033:-Generalised-AND%E2%80%90Join)
+
+* [WCP-37: Local Synchronizing Merge](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%9037:-Local-Synchronizing-Merge)
+
+* [WCP-38: General Synchronizing Merge](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%9038:-General-Synchronizing-Merge)
+
+* [WCP-41: Thread Merge](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%9041:-Thread-Merge)
+
+* [WCP-42: Thread Split](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%9042:-Thread-Split)
 
 
-These Basic Control Flow Patterns provide a foundation for modeling and analyzing the control flow aspects of business processes. By applying these patterns, process analysts can effectively represent various control flow scenarios and gain insight into process behaviors and dependencies
+***
+[1] "Workflow Control Patterns." Workflow Patterns. Retrieved March 29, 2024, from https://www.workflowpatterns.com
