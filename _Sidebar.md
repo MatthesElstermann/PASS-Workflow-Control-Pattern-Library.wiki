@@ -130,9 +130,6 @@
 
 </details>
 
-- [Examples](Examples)
-- [FAQ](FAQ)
-- [Contributing](Contributing)
 
 **Resources**
 
