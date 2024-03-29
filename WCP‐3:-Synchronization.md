@@ -1,17 +1,13 @@
 ## Description
-WCP-3, Synchronization, involves merging two or more parallel branches into a single subsequent branch. This pattern ensures that the execution threads of these parallel branches come together at a specific point in the process. Typically, these branches are created using the Parallel Split construct earlier in the process model. The synchronization point waits for all incoming branches to complete before passing control to the task immediately following it¹. This coordination prevents data inconsistencies and allows for a harmonized progression of the workflow.
+WCP-3, Synchronization, involves merging two or more parallel branches into a single subsequent branch. This pattern ensures that the execution threads of these parallel branches come together at a specific point in the process. Typically, these branches are created using the Parallel Split construct earlier in the process model. The synchronization point waits for all incoming branches to complete before passing control to the task immediately following it¹.
 
 ## Petri-Net Representation
-
-
-![image](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/Basic-Control-Flow-Patterns/WCP-3/wiki/WCP-3_PetriNet.png?raw=true)
-
-***
+To have a look at the petri net representation visit the [workflowpatterns](http://www.workflowpatterns.com/patterns/control/basic/wcp3.php) website.
 
 
 
 ## PASS Representation
-In PASS, the Synchronization always involves at least two subjects, as per the convention in the Subject Behavior Diagram (SBD) where all decisions are modeled as Exclusive Or decisions. In cases where there is only one subject, it is possible to achieve a form of Synchronization by employing a prior Parallel Split through a Choice Segment. However, it is important to note that this is considered a Pseudo Parallel Split, as discussed in [WCP-2 Variation 3](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%902:-Parallel-Split#pass-variation-3-pseudo-parallel-split-with-choice-segment-and-subsequent-synchronization-wcp-3).
+In PASS, the correct use of Synchronization always involves at least two subjects, as all decision are Exclusive or. In cases where there is only one subject, it is possible to achieve a form of Synchronization by employing a prior Parallel Split through a Choice Segment. However, it is important to note that this is considered a Pseudo Parallel Split, as discussed in [WCP-2, Variation 3](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%902:-Parallel-Split#pass-variation-3-pseudo-parallel-split-with-choice-segment-and-subsequent-synchronization-wcp-3).
 
 In PASS, we can generally distinguish between three variations of the Synchronization: [Synchronization Across 2 Subjects](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%903:-Synchronization#pass-variation-1-synchronization-across-2-subjects), [Synchronization Across 3 Subjects](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%903:-Synchronization#pass-variation-2-synchronization-across-3-subjects), and [Synchronization with one Subject, preceded by a Pseudo Parallel Split through ChoiceSegment](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%903:-Synchronization#pass-variation-3-synchronization-with-one-subject-preceded-by-a-pseudo-parallel-split-through-choicesegment).
 
@@ -19,7 +15,7 @@ In PASS, we can generally distinguish between three variations of the Synchroniz
 
 ![image](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/Basic-Control-Flow-Patterns/WCP-3/wiki/WCP-3_Variation1_Overview.png?raw=true)
 
-In the model above, two subjects can be seen with a message exchange from Subject 1 to Subject 2. The synchronization takes place within Subject 2 in this model, as there are initially two Control Flows, one in Subject 1 and the other in Subject 2. These are then synchronized using the Send State and Receive State linkage, so that the synchronization occurs within Subject 2, and the Control Flow continues from there.
+In the model above, two subjects can be seen with a message exchange from Subject 1 to Subject 2. The synchronization takes place within Subject 2 in this model, as there are initially two Control Flows, one in Subject 1 and the other in Subject 2. These are then synchronized using the Send- and Receive State linkage, so that the synchronization occurs within Subject 2, and the Control Flow continues from there.
 
 
 
@@ -28,7 +24,7 @@ In the model above, two subjects can be seen with a message exchange from Subjec
 <img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/Basic-Control-Flow-Patterns/WCP-3/wiki/WCP-3_Variation2_Overview_quer.png?raw=true" alt="WCP-3_Variation2_Overview_quer" width="1000">
 
 
-In this model, three subjects are visible. Subject 3 receives messages sequentially from Subject 1 and Subject 2. Afterward, the Control Flow continues in Subject 3, and the other two subjects reach their End States. Thus, synchronization occurs again using the Send State and Receive State linkage, specifically within Subject 3! The main difference from [Variation 1](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%903:-Synchronization#pass-variation-1-synchronization-across-2-subjects) is that, in this case, two Control Flows are synchronized again, but this time, the ongoing Control Flow takes place within a new subject.
+This representation involves three Subjects. Subject 3 receives messages sequentially from Subject 1 and Subject 2. Afterward, the Control Flow continues in Subject 3, and the other two subjects reach their End States. Thus, synchronization occurs again using the Send- and Receive State linkage, specifically within Subject 3! The main difference from [Variation 1](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%903:-Synchronization#pass-variation-1-synchronization-across-2-subjects) is that two Control Flows are synchronized aswll, but this time, the ongoing Control Flow takes place within a new subject.
 
 
 ### PASS Variation 3: Synchronization with one Subject, preceded by a Pseudo Parallel Split through ChoiceSegment
