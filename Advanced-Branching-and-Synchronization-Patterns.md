@@ -1,4 +1,3 @@
-# Advanced Branching and Synchronization Patterns
 The Basic Control Flow Patterns, introduced by van der Aalst, are a set of fundamental patterns that describe common control flow structures in business processes. These patterns provide a standardized way to represent and analyze the flow of activities and decisions within a process model.
 
 The Basic Control Flow Patterns comprises: WCP-1 to WCP-5. Each pattern represents a specific control flow structure and can be used to model different types of process behaviors. Let's briefly explore each category:
