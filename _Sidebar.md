@@ -44,9 +44,9 @@
   <details>
   <summary>Advanced Branching and Synchronization Patterns</summary>
 
-  - [Advanced Branching and Synchronization Patterns](Converting-Petri-Nets-to-PASS/Advanced-Branching-and-Synchronization-Patterns)
-    - [WCP-6: Multi-Choice](..)
-    - [WCP-7: Structured Synchronizing Merge](..)
+  - [Advanced Branching and Synchronization Patterns](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/Advanced-Branching-and-Synchronization-Patterns#advanced-branching-and-synchronization-patterns)
+    - [WCP-6: Multi-Choice](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%906:--Multi%E2%80%90Choice#wcp-6-multi-choice)
+    - [WCP-7: Structured Synchronizing Merge](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%907:-Structured-Synchronizing-Merge)
     - [WCP-8: Multi-Merge](..)
     - [WCP-9: Structured Discriminator](..)
     - [WCP-28: Blocking Discriminator](..)
