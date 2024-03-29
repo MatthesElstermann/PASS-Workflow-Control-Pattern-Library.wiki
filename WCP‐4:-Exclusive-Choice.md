@@ -1,5 +1,3 @@
-# WCP-4: Exclusive Choice
-
 ## Description
 The Exclusive Choice pattern is a branching mechanism where the control flow diverges into multiple paths based on a decision mechanism. Only one path is chosen at runtime, determined by real-time conditions or inputs. This pattern allows for dynamic decision-making, leading to flexible and adaptive process execution¹.
 
