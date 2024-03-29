@@ -45,9 +45,7 @@
   <summary>Advanced Branching and Synchronization Patterns</summary>
 
   - [Advanced Branching and Synchronization Patterns](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/Advanced-Branching-and-Synchronization-Patterns)
-    - [WCP-6: Multi-Choice](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%906:--Multi%E2%80%90Choice)
-    - [WCP-7: Structured Synchronizing Merge](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%907:-Structured-Synchronizing-Merge)
-    - [WCP-8: Multi-Merge](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%908:-Multi%E2%80%90Merge)
+    - [WCP‐6: Multi‐Choice, WCP‐7: Structured Synchronizing Merge, WCP‐8: Multi Merge](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%906:-Multi%E2%80%90Choice,-WCP%E2%80%907:--Structured-Synchronizing-Merge,-WCP%E2%80%908:-Multi-Merge)
     - [WCP-9: Structured Discriminator](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%909:-Structured-Discriminator)
     - [WCP-28: Blocking Discriminator](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%9028:-Blocking-Discriminator)
     - [WCP-29: Cancelling Discriminator](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%9029:-Cancelling-Discriminator)
