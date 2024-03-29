@@ -32,7 +32,7 @@
    <details>
    <summary>Basic Control Flow Patterns</summary>
 
-  - [Basic Control Flow Patterns](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/Basic-Control-Flow-Patterns#basic-control-flow-patterns)
+  - [Basic Control Flow Patterns](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/Basic-Control-Flow-Patterns)
     - [WCP-1: Sequence Pattern](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%901:-Sequence-Pattern)
     - [WCP-2: Parallel Split](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%902:-Parallel-Split)
     - [WCP-3: Synchronization](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%903:-Synchronization)
