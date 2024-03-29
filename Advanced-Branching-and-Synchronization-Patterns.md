@@ -1,10 +1,9 @@
-The Basic Control Flow Patterns, introduced by van der Aalst, are a set of fundamental patterns that describe common control flow structures in business processes. These patterns provide a standardized way to represent and analyze the flow of activities and decisions within a process model.
+The "Advanced Branching and Synchronization" pattern group encompasses complex patterns involving a series of branching and merging of process paths. Given their frequent reflection in business processes, they are deemed highly significant. However, many orchestrated modeling notations do not always directly support these "Advanced Branching and Synchronization" patterns. This chapter abstractly describes these patterns and implements them through choreographed modeling, illustrated by practical examples.
 
-The Basic Control Flow Patterns comprises: WCP-1 to WCP-5. Each pattern represents a specific control flow structure and can be used to model different types of process behaviors. Let's briefly explore each category:
 
 * [WCP-1 Sequence](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%901:-Sequence-Pattern): In this pattern, activities are executed sequentially, one after another, following a defined order. It represents a linear flow of activities where each activity depends on the successful completion of the previous one.
 
-* [WCP-2 Parallel Split](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%902:-Parallel-Split): This pattern enables parallel execution of activities. It represents a split in the process flow where multiple activities can be executed simultaneously, independent of each other. Once all parallel activities are completed, the process flow is consolidated again.
+* [WCP-2 Parallel Split](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%902:-Parallel-Split): This pattern enables parallel execution of activities. It represents a split in the process flow where multiple activities can be executed simultaneously, independent of each other.
 
 * [WCP-3 Synchronization](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%903:-Synchronization): This pattern is used to synchronize parallel branches in the process flow. It represents a join point where multiple parallel flows converge, ensuring that all parallel activities have completed before proceeding further.
 
