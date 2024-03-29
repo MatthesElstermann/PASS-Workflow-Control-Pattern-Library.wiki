@@ -1,9 +1,5 @@
-# Petri Nets
-
-Petri nets were introduced in 1962 in the dissertation titled "Communication of Automata" by Karl Adam Petri. They are used to describe sequential, concurrent, as well as mutually independent processes and workflows.
-
 ## Introduction
-
+Petri nets were introduced in 1962 in the dissertation titled "Communication of Automata" by Karl Adam Petri. They are used to describe sequential, concurrent, as well as mutually independent processes and workflows.
 In the context of business process modeling, Petri Nets offer a comprehensive tool for capturing and analyzing the flow of activities, decisions, and resources within a process. With their formal foundation, Petri Nets enable precise modeling and verification of system behavior.
 
 ## Components
