@@ -1,5 +1,3 @@
-# WCP-3: Synchronization
-
 ## Description
 WCP-3, Synchronization, involves merging two or more parallel branches into a single subsequent branch. This pattern ensures that the execution threads of these parallel branches come together at a specific point in the process. Typically, these branches are created using the Parallel Split construct earlier in the process model. The synchronization point waits for all incoming branches to complete before passing control to the task immediately following it¹. This coordination prevents data inconsistencies and allows for a harmonized progression of the workflow.
 
