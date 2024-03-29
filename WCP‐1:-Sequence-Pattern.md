@@ -2,7 +2,7 @@
 The Sequence Pattern consists of a series of activities connected in a linear sequence. The output of one activity serves as the input for the subsequent activity, ensuring a sequential flow of execution.
 
 ## Petri-Net Representation
-In a Petri-Net representation, the Sequence Pattern is depicted using a series of interconnected places and transitions. To have a look at the Petri-Net representation visit the [workflowpatterns](http://www.workflowpatterns.com/patterns/control/basic/wcp1.php) website.
+To have a look at the petri net representation, visit the [workflowpatterns](http://www.workflowpatterns.com/patterns/control/basic/wcp1.php) website.
 
 
 ## PASS Representation
