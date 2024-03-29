@@ -1,7 +1,3 @@
-# WCP-6: Multi-Choice
-
-
-
 ## Description
 ¹.
 
