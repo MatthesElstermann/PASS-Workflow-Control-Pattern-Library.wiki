@@ -1,8 +1,17 @@
 ## Description
-¹.
+By looking closer at each of the patterns, it is clear that they are interconnected. Thats why it is easier to show the patterns together at one Use Case.
+
+### WCP-6: Multi-Choice
+The branch diverges into two or more branches. It is similar to [WCP-4: Exclusive Choice](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%904:-Exclusive-Choice) since the decision which branch or branches to proceed on is made at runtime. The difference is that the thread of control can be here passed to multiple branches and in WCP-4 it is only passed to one branch.¹
+
+### WCP-7: Structured Synchronizing Merge
+Merging two or more branches from an earlier Multi-Choice construct to a single branch. In order to pass the thread of control to the subsequent branch, all active incoming branches must be enabled.¹
+
+### WCP-8: Multi Merge
+Merging two or more branches to a single branch. The difference to WCP-7 is that in this pattern the thread of control goes immediately to the subsequent branch without waiting for the other incoming branches to be enabled.¹
 
 ## Petri-Net Representation
-
+To have a look at the Petri-Net representations, visit the [workflowpatterns](http://www.workflowpatterns.com/patterns/control/) website
 
 
 ***
@@ -11,24 +20,10 @@
 
 ## PASS Representation
 
-In PASS, the Simple Merge pattern can be modeled even with just one subject, requiring only two distinct paths converging into a single point(path). In the following, two variations of the pattern are illustrated: [Simple Merge within a Subject](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%905:-Simple-Merge#pass-variation-1-simple-merge-within-a-subject) and [Simple Merge Across 3 Subjects with Message Routing](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%905:-Simple-Merge#pass-variation-2-simple-merge-across-3-subjects-with-message-routing).
 
 
-
-### PASS Variation 1: Simple Merge within a Subject
-
-<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/Basic-Control-Flow-Patterns/WCP-5/wiki/WCP-5_Variation1_Overview.png?raw=true" alt="WCP-5_Variation1_Overview" width="800">
-
-This model showcases the simplest variation of the Simple Merge pattern, involving only one subject. The Simple Merge pattern is implemented in the internal behavior of the subject (in the SBD). Furthermore, it's important to note that this Variation is an XOR-Join, since in PASS SBD's are always Exclusive Choice.
-
-### PASS Variation 2: Simple Merge Across 3 Subjects with Message Routing
-
-<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/Basic-Control-Flow-Patterns/WCP-5/wiki/WCP-5_Variation2_Overview.png?raw=true" alt="WCP-5_Variation2_Overview" width="650">
-
-
-In this model, three subjects are depicted in the SID. The subjects that send messages to Subject 3 are modeled as Interface Subjects since their internal behavior is not relevant for illustrating the WCP-3. However, it should be clear that these Interface Subjects do have internal behavior as they are responsible for sending the message to Subject 3. In Subject 3, the control flows are then merged through the Receive State (Simple Merge). Unlike [Variation 1](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%905:-Simple-Merge#pass-variation-1-simple-merge-within-a-subject), the Simple Merge in this model is cross-subject, as the original control flows are located within the Interface Subjects. Furthermore it's important to note that this is an Or-Join.
 
 
 ***
 
-[1] "Workflow Control Patterns." Workflow Patterns. Retrieved July 27, 2023, from https://www.workflowpatterns.com
+[1] "Workflow Control Patterns." Workflow Patterns. Retrieved March 29, 2024, from https://www.workflowpatterns.com
