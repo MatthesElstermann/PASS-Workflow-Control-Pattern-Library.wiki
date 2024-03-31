@@ -1,4 +1,3 @@
-## Description
 The Sequence Pattern consists of a series of activities connected in a linear sequence. The output of one activity serves as the input for the subsequent activity, ensuring a sequential flow of execution.
 
 ## Petri-Net Representation
