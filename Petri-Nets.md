@@ -40,4 +40,6 @@ By leveraging these advantages, Petri Nets have become a popular choice for mode
 
 For more detailed information, examples, and advanced topics related to Petri Nets, please refer to the additional resources and references provided in the sidebar.
 
+***
+
 [1] "Petri Net." Wikipedia, The Free Encyclopedia. Retrieved July 29, 2023, from https://de.wikipedia.org/wiki/Petri-Netz
