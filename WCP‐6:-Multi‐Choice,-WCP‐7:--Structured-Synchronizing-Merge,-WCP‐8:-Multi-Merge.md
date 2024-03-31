@@ -23,7 +23,7 @@ In this image WCP-6 is modeled, the Multi Choice can be found in the SBD of the 
 
 
 ### PASS Variation 2 (WCP-6): Pseudo Multi Choice within a Subject with Choice Segment
-![image](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/4df9d031-4d03-479e-83d1-b2f4354c727f)
+![image](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/d76729a0-bd7e-4a1c-9105-a3f2742ce3a9)
 
 This model showcases WCP-6 aswell. The Multi Choice can be found in the SBD of the Emergency Hotline (right image) again. The difference in this representation is that a Choice Segment is used to model the multiple choices the subject can take. But this pattern should be viewed with caution since it is considered a pseudo Multi Choice because a Choice Segment is used. The execution in the Choice Segment is not parallel. Nevertheless, for the sake of completeness, we include it.
 
@@ -36,7 +36,8 @@ The first half of the SBD of Emergency hotline is already explained in [Variatio
 
 
 ### PASS Variation 4 (WCP-7&WCP-8):
-![image](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/aa610a24-bd9e-434e-8ca6-d83873c7f764)
+![image](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/0e4f3155-ef84-40f3-a6bb-20daa34efa33)
+
 
 
 ### PASS Variation 5 (WCP-6&WCP-7&WCP-8):
