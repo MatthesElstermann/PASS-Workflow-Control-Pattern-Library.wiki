@@ -14,17 +14,17 @@ Merging two or more branches to a single branch. The difference to WCP-7 is that
 To have a look at the Petri-Net representations, visit the [workflowpatterns](http://www.workflowpatterns.com/patterns/control/) website
 
 ## PASS Representation
+For an better understanding of the patterns, an example where an Emergency hotline can despatche the police, the firefighters and the ambulance. Since this page contains three workflow control patterns (WCP-6, WCP-7 and WCP-8) not all of the following representations include all patterns. Thats why for each model it is written in the topic in brackets which pattern(s) it represents.
 
 
-### PASS Variation 1 (WCP-6):
+### PASS Variation 1 (WCP-6): Multi Choice within a Subject
 ![image](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/285c8c39-8819-40c3-9f51-36c5730797a9)
+In this image WCP-6 is modeled, the Multi Choice can be found in the SBD of the Emergency Hotline (right image). Since the Do State "Decide on action" has multiple outgoings.
 
 
-
-
-### PASS Variation 2 (WCP-6):
+### PASS Variation 2 (WCP-6): Pseudo Multi Choice within a Subject with Choice Segment
 ![image](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/4df9d031-4d03-479e-83d1-b2f4354c727f)
-
+This model showcases WCP-6 aswell. The Multi Choice can be found in the SBD of the Emergency Hotline (right image) again. The difference in this representation is that a Choice Segment is used to model the multiple choices the subject can take. But this pattern should be viewed with caution since it is considered a pseudo Multi Choice because a Choice Segment is used. The execution in the Choice Segment is not parallel. Nevertheless, for the sake of completeness, we include it.
 
 ### PASS Variation 3 (WCP-7&WCP-8):
 ![image](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/f34e364e-2a2c-4673-bb26-b148188ef639)
