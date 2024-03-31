@@ -1,4 +1,3 @@
-## Description
 Simple Merge refers to the convergence of two or more branches into a single subsequent branch. Each activation of an incoming branch leads to the thread of control being passed to the subsequent branch. The Simple Merge pattern allows for the merging of multiple distinct branches without synchronizing them¹.
 
 ## Petri-Net Representation
