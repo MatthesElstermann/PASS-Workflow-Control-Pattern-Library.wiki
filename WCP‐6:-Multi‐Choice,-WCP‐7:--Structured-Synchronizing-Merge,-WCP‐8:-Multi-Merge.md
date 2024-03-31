@@ -36,12 +36,14 @@ The first half of the SBD of Emergency hotline is already explained in [Variatio
 
 
 ### PASS Variation 4 (WCP-6&WCP-7&WCP-8):
-![image](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/0e4f3155-ef84-40f3-a6bb-20daa34efa33)
+![image](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/edfe4789-55df-44ed-a3c6-847c27b9ca1c)
+
 
 
 
 ### PASS Variation 5 (WCP-6&WCP-7&WCP-8):
-![image](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/05f5f0f9-13ef-419e-b60d-b75a7254e1b3)
+![image](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/a01fb818-54d7-4e8c-b143-35b6256f1cd9)
+
 
 
 
