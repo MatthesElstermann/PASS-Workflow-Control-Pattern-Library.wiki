@@ -18,16 +18,21 @@ For an better understanding of the patterns, an example where an Emergency hotli
 
 ### PASS Variation 1 (WCP-6): Multi Choice within a Subject
 ![image](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/285c8c39-8819-40c3-9f51-36c5730797a9)
+
 In this image WCP-6 is modeled, the Multi Choice can be found in the SBD of the Emergency Hotline (right image). Since the Do State "Decide on action" has multiple outgoings.
 
 
 ### PASS Variation 2 (WCP-6): Pseudo Multi Choice within a Subject with Choice Segment
 ![image](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/4df9d031-4d03-479e-83d1-b2f4354c727f)
+
 This model showcases WCP-6 aswell. The Multi Choice can be found in the SBD of the Emergency Hotline (right image) again. The difference in this representation is that a Choice Segment is used to model the multiple choices the subject can take. But this pattern should be viewed with caution since it is considered a pseudo Multi Choice because a Choice Segment is used. The execution in the Choice Segment is not parallel. Nevertheless, for the sake of completeness, we include it.
 
-### PASS Variation 3 (WCP-7&WCP-8):
+### PASS Variation 3 (WCP-6&WCP-7&WCP-8)Multi and Structured Synchronizing Merge within a Subject:
 ![image](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/f34e364e-2a2c-4673-bb26-b148188ef639)
 
+The first half of the SBD of Emergency hotline is already explained in [Variation 1](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%906:-Multi%E2%80%90Choice,-WCP%E2%80%907:--Structured-Synchronizing-Merge,-WCP%E2%80%908:-Multi-Merge#pass-variation-1-wcp-6-multi-choice-within-a-subject) and this covers **WCP-6**.
+**WCP-7** can be found in the second half of the SBD of Emergency Hotline. The Receive Transition "all site reports received, commence case" makes sure that all site reports are received before continueing with the process.
+**WCP-8** can be found in the first half of the SBD of Emergency Hotline since the three Send Transitions are merged in the "Decide on action" Do State and there is no waiting fotr other incoming branches such as in WCP-7 with "all site reports received, commence case".
 
 
 ### PASS Variation 4 (WCP-7&WCP-8):
