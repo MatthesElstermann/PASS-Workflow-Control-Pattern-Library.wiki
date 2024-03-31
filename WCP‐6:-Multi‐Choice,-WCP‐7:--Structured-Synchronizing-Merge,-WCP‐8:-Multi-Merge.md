@@ -1,4 +1,3 @@
-## Description
 By looking closer at each of the patterns, it is clear that they are interconnected. Thats why it is easier to show the patterns together at one Use Case.
 
 ### WCP-6: Multi-Choice
