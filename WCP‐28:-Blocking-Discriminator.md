@@ -6,7 +6,7 @@ To have a look at the Petri-Net representations, visit the [workflowpatterns](ht
 
 ## PASS Representation
 The Blocking Discriminator pattern will be explained by an Use Case to get a better understanding of it. It is the same Use Case as in [WCP-9](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%909:-Structured-Discriminator). In this pattern it will still choose one path to go, so one service is booked, but before continueing on restarting the process it must wait for all side processes to be done which means all offers must be received.
-
+There are two Variations: [Blocking Discriminator within a Subject](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%9028:-Blocking-Discriminator#pass-variation-1-blocking-discriminator-within-a-subject) and [Blocking Discriminator within a Subject with Multi Subject](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%9028:-Blocking-Discriminator#pass-variation-2-blocking-discriminator-within-a-subject-with-multi-subject).
 
 ### PASS Variation 1: Blocking Discriminator within a Subject
 ![image](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/92b2a744-abb7-4506-9993-61da5cdb03b8)
