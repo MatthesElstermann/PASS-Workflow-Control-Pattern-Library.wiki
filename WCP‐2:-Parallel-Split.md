@@ -1,4 +1,3 @@
-## Description
 WCP-2, also known as "Parallel Split," is a basic control flow pattern that represents the divergence of a branch into two or more parallel branches, enabling tasks to be executed simultaneously¹.
 
 ## Petri-Net Representation
@@ -30,11 +29,6 @@ In this model, three subjects are involved, and the Parallel Split is initiated 
 <img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/Basic-Control-Flow-Patterns/WCP-2/wiki/WCP-2_Variation3_Overview.png?raw=true" alt="WCP-2_Variation3_Overview" width="800">
 
 This representation involves only one Subject. The Parallel Split is achieved through the ChoiceSegment. However, it is considered a Pseudo Parallel Split because the execution is not parallel. Nevertheless, for the sake of completeness, we include it. Additionally, this model combines two workflow control patterns, including [WCP-3](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%903:-Synchronization) through the subsequent synchronization.
-## Discussion
-
-WCP-2 is widely utilized and also applied within PASS. However, caution should be exercised when using the Choice Segment to achieve the Parallel Split, as it's execution is not parallel, as depicted in [Variation 3](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%902:-Parallel-Split#pass-variation-3-pseudo-parallel-split-with-choice-segment-and-subsequent-synchronization-wcp-3).
-
-
 
 ***
 
