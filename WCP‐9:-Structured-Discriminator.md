@@ -1,4 +1,4 @@
-The prerequisite for the Structured discriminator pattern is an AND Split and it must merge all of the branches to one single subsequent path. The thread of control is passed to the single subsequent path when the first incoming path is enabled it doesn't wait for the other paths to be enabled. While the thread of control is now passed on to the single subsequent path, the other incoming branches will continue with their tasks but it doesn't change the output of the merge since the single subsequent path can the power only be passed on once.¹
+The Structured Discriminator pattern requires an AND Split to merge all branches into a single subsequent path. Control is passed to this path as soon as the first incoming path is enabled, without waiting for the others. After control is transferred, other branches continue their tasks, but this doesn't affect the outcome of the merge, as control can only be passed once.¹
 
 ## Petri-Net Representation
 To have a look at the Petri-Net representations, visit the [workflowpatterns](http://www.workflowpatterns.com/patterns/control/advanced_branching/wcp9.php) website.
@@ -6,6 +6,11 @@ To have a look at the Petri-Net representations, visit the [workflowpatterns](ht
 ## PASS Representation
 
 
+### PASS Variation 1:
+![image](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/207ce306-5658-4488-ab71-a84507e1144a)
+
+### PASS Variation 2:
+![image](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/bc02c4f9-7b4f-4aee-a214-53fbb1cd66c5)
 
 
 
