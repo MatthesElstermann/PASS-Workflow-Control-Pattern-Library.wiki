@@ -35,7 +35,7 @@ The first half of the SBD of Emergency hotline is already explained in [Variatio
 **WCP-8** can be found in the first half of the SBD of Emergency Hotline since the three Send Transitions are merged in the "Decide on action" Do State and there is no waiting fotr other incoming branches such as in WCP-7 with "all site reports received, commence case".
 
 
-### PASS Variation 4 (WCP-7&WCP-8):
+### PASS Variation 4 (WCP-6&WCP-7&WCP-8):
 ![image](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/0e4f3155-ef84-40f3-a6bb-20daa34efa33)
 
 
