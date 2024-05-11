@@ -1,4 +1,4 @@
-aomehting¹
+The Blocking Partial Join (WCP 31) merges parallel branches into a single subsequent branch after prior divergences, activating it once a specified subset of branches (n) is enabled. The join resets only after all active branches have been completed, blocking further activations until this reset. The [Structured Partial Join (WCP 30)](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%9030:-Structured-Partial-Join) also merges branches but allows subsequent activations after the reset. The primary difference is that WCP 31 enforces stricter control, ensuring exclusive execution by preventing branch overlaps, while [WCP 30](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%9030:-Structured-Partial-Join) provides more flexibility for repeated activations.¹
 
 ## Petri-net Representation
 
