@@ -1,5 +1,5 @@
 ## Petri-net Representation
-To have a look at the Petri-Net representations, visit the [workflowpatterns](http://www.workflowpatterns.com/patterns/control/new/wcp29.php) website.
+To have a look at the Petri-Net representations, visit the [workflowpatterns](http://www.workflowpatterns.com/patterns/control/new/wcp31.php) website.
 
 ## PASS Representation
 
