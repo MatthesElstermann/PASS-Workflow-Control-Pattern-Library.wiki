@@ -14,7 +14,7 @@ To get an better understanding of the pattern it is showcased with the same Use 
 In this workflow control pattern, only the SBD of Marketing is crucial for understanding. Due to the presence of three consecutive Send States, three parallel branches are active. Two of these branches are merged by two consecutive Receive States. When two of the three incoming branches are combined into a single subsequent branch (the Do State in the SBD), the pattern concludes.
 
 
-### PASS Variation 2: Structured Partial Join within a Subject with a Multi Subject
+### PASS Variation 2: Structured Partial Join within a Subject featuring a Multi Subject
 
 <img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/082a4f34-2c4d-4e01-a756-a5917e7343e4" alt="WCP-30_Variation2_Overview" width="800">
 
