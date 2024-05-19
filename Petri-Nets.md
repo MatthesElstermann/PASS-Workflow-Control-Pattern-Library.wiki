@@ -7,7 +7,7 @@ In its basic form, a Petri net is represented as a graph composed of two types o
 
 Petri Nets consist of several fundamental components that define the structure and behavior of a system. These components include:
 
-<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/PetriNet/PetriNet_Overview.png?raw=true" alt= "WCP-1_Variation2_Overview" width="700">
+<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/PetriNet/PetriNet_Overview.png?raw=true" alt= "WCP-1_Variation2_Overview" width="600">
 
 - **Places**: Nodes that hold tokens representing different states or resources in a system.
 - **Transitions**: Represent activities or events that cause state changes.
