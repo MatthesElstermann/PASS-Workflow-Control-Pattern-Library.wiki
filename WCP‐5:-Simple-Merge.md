@@ -13,14 +13,14 @@ In PASS, the Simple Merge pattern can be modeled with only involving one subject
 
 ### PASS Variation 1: Simple Merge Across 3 Subjects with Message Routing
 
-<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/Basic-Control-Flow-Patterns/WCP-5/wiki/WCP-5_Variation1_Overview.png?raw=true" alt="WCP-5_Variation1_Overview" width="800">
+<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/Basic-Control-Flow-Patterns/WCP-5/wiki/WCP-5_Variation1_Overview.png?raw=true" alt="WCP-5_Variation1_Overview" width="600">
 
 This representation involves three subjects. The Subjects which send messages to Subject 3 are modeled as Interface Subjects since their behavior is not relevant for illustrating the WCP-3. In Subject 3, the control flows are then merged through the Receive State (Simple Merge). Unlike [Variation 2](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%905:-Simple-Merge#pass-variation-2-simple-merge-within-a-subject), the Simple Merge in this model is cross-subject, as the original control flows are located within the Interface Subjects. Furthermore it's important to note that this is an Or-Join.
 
 
 ### PASS Variation 2: Simple Merge within a Subject
 
-<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/Basic-Control-Flow-Patterns/WCP-5/wiki/WCP-5_Variation2_Overview.png?raw=true" alt="WCP-5_Variation2_Overview" width="650">
+<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/blob/main/Basic-Control-Flow-Patterns/WCP-5/wiki/WCP-5_Variation2_Overview.png?raw=true" alt="WCP-5_Variation2_Overview" width="500">
 
 
 This model showcases the simplest variation of the Simple Merge pattern, involving only one subject. The Simple Merge pattern is implemented in the internal behavior of the subject (in the SBD). Furthermore, it's important to note that this Variation is an XOR-Join, since in PASS SBD's are always Exclusive Choice.
