@@ -1,4 +1,4 @@
-The Cancelling Partial Join pattern (WCP-32) allows multiple branches to converge into a single branch. The process continues when a specified number (n) of these branches are completed, which is less than the total number (m). The remaining branches are then cancelled.
+The Cancelling Partial Join pattern (WCP-32) allows multiple branches to converge into a single branch. The process continues when a specified number (n) of these branches are completed, which is less than the total number (m). The remaining branches are then cancelled.¹
 
 ## Petri-net Representation
 To have a look at the Petri-Net representations, visit the [workflowpatterns](http://www.workflowpatterns.com/patterns/control/new/wcp32.php) website.
@@ -17,3 +17,5 @@ The SBD of Marketing is comparable to previous WCPs. It features a parallel spli
 
 The primary difference with this WCP is that the remaining branches are cancelled by sending them the message "offer allocated," which terminates their process by activating the Guard Receive State.
 
+***
+[1] "Workflow Control Patterns." Workflow Patterns. Retrieved May 20, 2024, from https://www.workflowpatterns.com/
