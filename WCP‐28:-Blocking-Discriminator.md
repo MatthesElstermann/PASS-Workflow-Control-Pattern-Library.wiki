@@ -9,13 +9,15 @@ The Blocking Discriminator pattern will be explained by an Use Case to get a bet
 There are two Variations: [Blocking Discriminator within a Subject](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%9028:-Blocking-Discriminator#pass-variation-1-blocking-discriminator-within-a-subject) and [Blocking Discriminator within a Subject with Multi Subject](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%9028:-Blocking-Discriminator#pass-variation-2-blocking-discriminator-within-a-subject-with-multi-subject).
 
 ### PASS Variation 1: Blocking Discriminator within a Subject
-![image](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/92b2a744-abb7-4506-9993-61da5cdb03b8)
+<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/92b2a744-abb7-4506-9993-61da5cdb03b8" width="900"/>
+
 
 In this representation it showcases the Blocking Discriminator pattern by choosing one service to book and having to wait afterwards for the rest of the offers to be received. So that the process can only restart when all side tasks are done.
 
 
 ### PASS Variation 2: Blocking Discriminator within a Subject with Multi Subject
-![image](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/dba16804-f2c6-42b6-9590-4707b9b75362)
+<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/dba16804-f2c6-42b6-9590-4707b9b75362" width="650"/>
+
 
 This representation uses the same example as the above one just with a multi Subject instead of three single subjects. So it will only book a service when all offers are received and then continue with starting the process over. Which ensures that all side tasks are done.
 
