@@ -21,18 +21,21 @@ In the remaining variations WCP-6 is covered aswell as WCP-7 and WCP-8: [Multi a
 
 
 ### PASS Variation 1 (WCP-6): Multi Choice within a Subject
-![image](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/285c8c39-8819-40c3-9f51-36c5730797a9)
+
+<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/285c8c39-8819-40c3-9f51-36c5730797a9" width=800>
 
 In this image WCP-6 is modeled, the Multi Choice can be found in the SBD of the Emergency Hotline (right image). Since the Do State "Decide on action" has multiple outgoings.
 
 
 ### PASS Variation 2 (WCP-6): Multi Choice within a Subject with Choice Segment
-![image](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/d76729a0-bd7e-4a1c-9105-a3f2742ce3a9)
+
+<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/d76729a0-bd7e-4a1c-9105-a3f2742ce3a9" width=800>
 
 This model showcases WCP-6 aswell. The Multi Choice can be found in the SBD of the Emergency Hotline (right image) again. The difference in this representation is that a Choice Segment is used to model the multiple choices the subject can take. Important to note is that each of the paths is optional, so that it actually is a choice.
 
 ### PASS Variation 3 (WCP-6&WCP-7&WCP-8): Multi and Structured Synchronizing Merge within a Subject
-![image](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/f34e364e-2a2c-4673-bb26-b148188ef639)
+
+<img src=https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/f34e364e-2a2c-4673-bb26-b148188ef639 width=800>
 
 The first half of the SBD of Emergency hotline is already explained in [Variation 1](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%906:-Multi%E2%80%90Choice,-WCP%E2%80%907:--Structured-Synchronizing-Merge,-WCP%E2%80%908:-Multi-Merge#pass-variation-1-wcp-6-multi-choice-within-a-subject) and this covers **WCP-6**.
 **WCP-7** can be found in the second half of the SBD of Emergency Hotline. The Receive Transition "all site reports received, commence case" makes sure that all site reports are received before continueing with the process.
@@ -40,7 +43,8 @@ The first half of the SBD of Emergency hotline is already explained in [Variatio
 
 
 ### PASS Variation 4 (WCP-6&WCP-7&WCP-8):  Multi Choice, Multi- and Structured Synchronizing Merge within a Subject with Choice Segment
-![image](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/edfe4789-55df-44ed-a3c6-847c27b9ca1c)
+
+<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/edfe4789-55df-44ed-a3c6-847c27b9ca1c" width = 1000>
 
 **WCP-6** can be found at the start of the Choice Segment because it is multiple Choice due to the Choice Segment, same as in [Variation 2](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%906:-Multi%E2%80%90Choice,-WCP%E2%80%907:--Structured-Synchronizing-Merge,-WCP%E2%80%908:-Multi-Merge#pass-variation-2-wcp-6-pseudo-multi-choice-within-a-subject-with-choice-segment).
 **WCP-7** and **WCP-8** are represented through the merge at the end of the Choice Segment and because each of the paths is optional.
@@ -49,7 +53,8 @@ The first half of the SBD of Emergency hotline is already explained in [Variatio
 
 
 ### PASS Variation 5 (WCP-6&WCP-7&WCP-8): Multi Choice, Multi- and Structured Synchronizing Merge with Multi Subject
-![image](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/a01fb818-54d7-4e8c-b143-35b6256f1cd9)
+
+<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/a01fb818-54d7-4e8c-b143-35b6256f1cd9" width=600>
 
 **WCP-6** is represented in the Send Transition because it includes cardinality. That means that the subject Emergency hotline will despatch a call to 0 till maximum 3 Emergency services which is multiple choice. 
 **WCP-7** and **WCP-8** are represented in the Receive Transition which has the condition to wait for site reports from all known till it continues with the process. So there takes the merging process place.
