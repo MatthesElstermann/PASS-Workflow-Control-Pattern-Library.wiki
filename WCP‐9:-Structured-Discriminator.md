@@ -7,13 +7,15 @@ To have a look at the Petri-Net representations, visit the [workflowpatterns](ht
 The Structured discriminator pattern will be shown by using a real life example to get a better understanding of it. The subject Marketing is the subject we are focusing on and looking at the behavior (SBD) of it. It requests offers, waits for them and then chooses one and **only** one offer.
 There are two variations on how to model it: [Structured Discriminator within a Subject](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%909:-Structured-Discriminator#pass-variation-1-structured-discriminator-within-a-subject) and [Structured Discriminator within a Subject with a Multi Subject](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%909:-Structured-Discriminator#pass-variation-2-structured-discriminator-within-a-subject-with-a-multi-subject).
 
-### PASS Variation 1: Structured Discriminator within a Subject 
-![image](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/207ce306-5658-4488-ab71-a84507e1144a)
+### PASS Variation 1: Structured Discriminator within a Subject
+
+<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/207ce306-5658-4488-ab71-a84507e1144a" width=900>
 
 The Structured Discriminator pattern can be found within and after the Receive state "wait for offers and choose one" since it can receive multiple offers but only book one service. So the main subsequent path will only continue for the first service booked, while it can still receive offers, but they can't trigger the subsequent path.
 
 ### PASS Variation 2: Structured Discriminator within a Subject with a Multi Subject
-![image](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/bc02c4f9-7b4f-4aee-a214-53fbb1cd66c5)
+
+<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/bc02c4f9-7b4f-4aee-a214-53fbb1cd66c5" width=650>
 
 It is the same Use Case as in [Variation 1](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%909:-Structured-Discriminator#pass-variation-1-structured-discriminator-within-a-subject) but it works with a Multi Subject. Due to the cardinality restriction it will only receive one offer and book one service. So the power of control is passed on with the service booked, while the other subjects can still place an offer to the Marketing subject but it can't trigger the subsequent path.
 
