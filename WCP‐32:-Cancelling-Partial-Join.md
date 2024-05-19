@@ -8,7 +8,7 @@ To get an better understanding of the pattern, it is showcased with the same Use
 
 ### PASS Variation 1: Cancelling Partial Join within a Subject
 
-<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/7d2e6e6b-c405-4d99-9e8a-29495e9d9f4b" width=1500>
+<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/7d2e6e6b-c405-4d99-9e8a-29495e9d9f4b" width=2000>
 
 
 The SID of the process model is the same as in [WCP-29: Cancelling Discriminator](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%9029:-Cancelling-Discriminator), as both are "Cancelling" patterns and use Guard Extensions to achieve this. Additionally, the SBDs of all Subjects, except for Marketing, are the same.
