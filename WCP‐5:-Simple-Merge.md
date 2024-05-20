@@ -7,7 +7,9 @@ To have a look at the petri net representation, visit the [workflowpatterns](htt
 
 ## PASS Representation
 
-In PASS, the Simple Merge pattern can be modeled with only involving one subject, requiring only two distinct paths converging into a single point(path). In the following, two variations of the pattern are illustrated: [Simple Merge within a Subject](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%905:-Simple-Merge#pass-variation-1-simple-merge-within-a-subject) and [Simple Merge Across 3 Subjects with Message Routing](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%905:-Simple-Merge#pass-variation-2-simple-merge-across-3-subjects-with-message-routing).
+In PASS, the Simple Merge pattern can be modeled with only involving one subject, requiring only two distinct paths converging into a single point(path). In the following, two variations of the pattern are illustrated: 
+1. [Simple Merge within a Subject](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%905:-Simple-Merge#pass-variation-1-simple-merge-within-a-subject) 
+1. [Simple Merge Across 3 Subjects with Message Routing](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%905:-Simple-Merge#pass-variation-2-simple-merge-across-3-subjects-with-message-routing).
 
 
 
