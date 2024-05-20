@@ -5,7 +5,9 @@ To have a look at the Petri-Net representations, visit the [workflowpatterns](ht
 
 ## PASS Representation
 The Structured discriminator pattern will be shown by using a real life example to get a better understanding of it. The subject Marketing is the subject we are focusing on and looking at the behavior (SBD) of it. It requests offers, waits for them and then chooses one and **only** one offer.
-There are two variations on how to model it: [Structured Discriminator within a Subject](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%909:-Structured-Discriminator#pass-variation-1-structured-discriminator-within-a-subject) and [Structured Discriminator within a Subject with a Multi Subject](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%909:-Structured-Discriminator#pass-variation-2-structured-discriminator-within-a-subject-with-a-multi-subject).
+There are two variations on how to model it: 
+1. [Structured Discriminator within a Subject](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%909:-Structured-Discriminator#pass-variation-1-structured-discriminator-within-a-subject) 
+1. [Structured Discriminator within a Subject with a Multi Subject](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%909:-Structured-Discriminator#pass-variation-2-structured-discriminator-within-a-subject-with-a-multi-subject).
 
 ### PASS Variation 1: Structured Discriminator within a Subject
 
