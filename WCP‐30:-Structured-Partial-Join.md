@@ -4,7 +4,10 @@ To have a look at the Petri-Net representations, visit the [workflowpatterns](ht
 
 ## PASS Representation
 
-To get an better understanding of the pattern it is showcased with the same Use Case as in [WCP-9](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%909:-Structured-Discriminator), in [WCP-28](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%9028:-Blocking-Discriminator) and in [WCP-29](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%9029:-Cancelling-Discriminator).
+To get an better understanding of the pattern it is showcased with the same Use Case as in [WCP-9](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%909:-Structured-Discriminator), in [WCP-28](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%9028:-Blocking-Discriminator) and in [WCP-29](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%9029:-Cancelling-Discriminator). 
+In PASS there are two ways to represent this pattern:
+1. [Structured Partial Join within a Subject](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%9030:-Structured-Partial-Join#pass-variation-1-structured-partial-join-within-a-subject)
+1. [Structured Partial Join within a Subject featuring a Multi Subject](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%9030:-Structured-Partial-Join#pass-variation-2-structured-partial-join-within-a-subject-featuring-a-multi-subject)
 
 
 ### PASS Variation 1: Structured Partial Join within a Subject
