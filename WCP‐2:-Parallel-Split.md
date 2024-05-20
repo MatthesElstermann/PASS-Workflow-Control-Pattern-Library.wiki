@@ -6,7 +6,11 @@ To have a look at the petri net representation, visit the [workflowpatterns](htt
 ## PASS Representation
 In PASS, the Parallel Split always involves at least two subjects, as per the convention in the Subject Behavior Diagram (SBD) where all decisions are Exclusive Or. With only one subject, it would be possible to achieve a parallel-like behavior using a Choice Segment, but this is considered a Pseudo Parallel Split, which will be further explained in [Variation 3](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%902:-Parallel-Split#pass-variation-3-pseudo-parallel-split-with-choice-segment-and-subsequent-synchronization-wcp-3).
 
-In PASS, we can generally distinguish between three variations of the Parallel Split: [Parallel Split Across 2  Subjects with Message Exchange](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%902:-Parallel-Split#pass-variation-1-parallel-split-across-2-subjects-with-message-exchange), [Parallel Split with Concurrent Processes: Initiating Parallel Activities](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%902:-Parallel-Split#pass-variation-2-parallel-split-with-concurrent-processes-initiating-parallel-activities), and [Pseudo Parallel Split with Choice Segment and subsequent Synchronization (WCP-3)](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%902:-Parallel-Split#pass-variation-3-pseudo-parallel-split-with-choice-segment-and-subsequent-synchronization-wcp-3).
+In PASS, we can generally distinguish between three variations of the Parallel Split: 
+
+1. [Parallel Split Across 2  Subjects with Message Exchange](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%902:-Parallel-Split#pass-variation-1-parallel-split-across-2-subjects-with-message-exchange) 
+1. [Parallel Split with Concurrent Processes: Initiating Parallel Activities](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%902:-Parallel-Split#pass-variation-2-parallel-split-with-concurrent-processes-initiating-parallel-activities) 
+1. [Pseudo Parallel Split with Choice Segment and subsequent Synchronization (WCP-3)](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%902:-Parallel-Split#pass-variation-3-pseudo-parallel-split-with-choice-segment-and-subsequent-synchronization-wcp-3).
 
 ### PASS Variation 1: Parallel Split Across 2 Subjects with Message Exchange 
 
