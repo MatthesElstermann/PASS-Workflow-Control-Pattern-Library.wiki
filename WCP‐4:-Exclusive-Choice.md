@@ -8,7 +8,10 @@ To have a look at the petri net representation, visit the [workflowpatterns](htt
 ## PASS Representation
 Pass Exclusive Choice already works with a single subject since when two transitions originate from a state, they are always mutually exclusive. Due to this characteristic of the modeling language, these Exclusive Choice patterns are straightforward to model. 
 
-The following presents three variations to get a better understanding of it: [Exclusive Choice within a Subject](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%904:-Exclusive-Choice#pass-variation-1-exclusive-choice-within-a-subject), [Exclusive Choice Across 3 Subjects with Message Routing](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%904:-Exclusive-Choice#pass-variation-2-exclusive-choice-across-3-subjects-with-message-routing) and [Exclusive Choice among 3 Subjects Using a Receive State](
+The following presents three variations to get a better understanding of it: 
+1. [Exclusive Choice within a Subject](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%904:-Exclusive-Choice#pass-variation-1-exclusive-choice-within-a-subject)
+1. [Exclusive Choice Across 3 Subjects with Message Routing](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%904:-Exclusive-Choice#pass-variation-2-exclusive-choice-across-3-subjects-with-message-routing)
+1. [Exclusive Choice among 3 Subjects Using a Receive State](
 https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%904:-Exclusive-Choice#pass-variation-3-exclusive-choice-among-3-subjects-using-a-receive-state).
 
 
