@@ -5,8 +5,9 @@ To have a look at the Petri-Net representations, visit the [workflowpatterns](ht
 
 
 ## PASS Representation
+To get an better understanding of the pattern, it is showcased with a simular Use Case as the other patterns in this section. The main process we need to have a look at is the SBD of Marketing since the Split, the dynamic choice or better the consequence of the dynamic choice and lastly the merge is depicted in this subjects behaviour. The other SBDs depicts the multiple parallel branches and its dynamic choice within the SBD. The first Variation: [PASS Variation 1: Local Synchronizing Merge with only dynamic choices]()
 
-### PASS Variation 1:
+### PASS Variation 1: Local Synchronizing Merge with only dynamic choices
 
 
 
@@ -17,9 +18,9 @@ To have a look at the Petri-Net representations, visit the [workflowpatterns](ht
 
 
 
-### PASS Variation 2:
+### PASS Variation 2: Local Synchronizing Merge with only one dynamic Choice using Choice Segment
 
-<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/c140ad54-dbb5-4c0e-b2d0-90656c06c4d3" alt="WCP-37_Variation2_Overview" width="700">
+<img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/c140ad54-dbb5-4c0e-b2d0-90656c06c4d3" alt="WCP-37_Variation2_Overview" width="600">
 
 
 
