@@ -8,8 +8,8 @@ To have a look at the Petri-Net representations, visit the [workflowpatterns](ht
 
 To better understand the pattern, it is showcased with a similar use case as the other patterns in this section. The main process to examine is the SBD of Marketing, as it illustrates the Split and the resulting merge in this subject's behavior. The other SBDs show the multiple parallel branches and their dynamic choices. There are two variations of this pattern:
 
-* [PASS Variation 1: Local Synchronizing Merge with only dynamic choices](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%9037:-Local-Synchronizing-Merge#pass-variation-1-local-synchronizing-merge-with-only-dynamic-choices)
-* [PASS Variation 2: Local Synchronizing Merge with only one dynamic choice featuring a Choice Segment](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%9037:-Local-Synchronizing-Merge#pass-variation-2-local-synchronizing-merge-with-only-one-dynamic-choice-featuring-a-choice-segment).
+1.  [Local Synchronizing Merge with only dynamic choices](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%9037:-Local-Synchronizing-Merge#pass-variation-1-local-synchronizing-merge-with-only-dynamic-choices)
+1. [Local Synchronizing Merge with only one dynamic choice featuring a Choice Segment](https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/wiki/WCP%E2%80%9037:-Local-Synchronizing-Merge#pass-variation-2-local-synchronizing-merge-with-only-one-dynamic-choice-featuring-a-choice-segment).
 
 
 ### PASS Variation 1: Local Synchronizing Merge with only dynamic choices
