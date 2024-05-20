@@ -11,7 +11,7 @@ Customer service communicates with and assigns tasks to the various departments 
 
 <img src="https://github.com/MatthesElstermann/PASS-Workflow-Control-Pattern-Library/assets/120507810/fc07f7a6-b0a6-4cdd-bc30-683a8cb93344" width=900>
 
-The SID illustrates the situation described above, but only the SBDs of Customer Service and Secretariat are needed to explain the pattern. The process starts in the SBD of Customer Service, where the required AND Split is depicted by three consecutive Send States, creating three independent branches and completing the Customer Service process. The subsequent task necessary for the pattern is the Do State "send welcome present" in the SBD of Secretariat. Synchronization for this task is achieved through three consecutive Receive States, ensuring the multiple branches are merged.
+The SID illustrates the situation described above, but only the SBDs of Customer Service and Secretariat are needed to explain the pattern. The process starts in the SBD of Customer Service, where the required AND Split is depicted by three consecutive Send States, creating three independent branches and completing the Customer Service process. The subsequent task necessary for the pattern is the Do State "send welcome present" in the SBD of Secretariat. Synchronization for this task is achieved through three consecutive Receive States.
 
 
 ***
